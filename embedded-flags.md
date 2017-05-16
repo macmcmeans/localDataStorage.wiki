@@ -1,0 +1,1 @@
+Native data types are tracked, when written to localStorage, via invisible 2-byte markers. Thus, a total of 4 bytes of storage overhead is required to track the type of data written per key.
