@@ -4,8 +4,9 @@ This method stores _value_ under _keyName_, where the key prefix is prepended to
 
 EXAMPLES:
 
-localDataStorage.set( 'key1', 'test data' )
-localDataStorage.set( 'key1', 1200.0047 )
-localDataStorage.set( 'key1', [1,2,3,6,9,12] )
+* localDataStorage.set( 'key1', 'Belgian' )
+* localDataStorage.set( 'key1', 1200.0047 )
+* localDataStorage.set( 'key1', true )
+* localDataStorage.set( 'key1', { 'RSK' : [1,3,5,7,9] } )
 
 The complement to this is [**get**](get).
