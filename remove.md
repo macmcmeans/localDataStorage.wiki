@@ -1,6 +1,6 @@
 **localDataStorage.remove( keyName )**
 
-This method deletes _keyName_ (and its _value_). The operation cannot be undone.
+This method deletes _keyName_ (and the value stored under it). The operation cannot be undone.
 
 EXAMPLES:
 
