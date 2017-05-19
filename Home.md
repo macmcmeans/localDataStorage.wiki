@@ -9,6 +9,6 @@ The usual methods:
 
 &nbsp;
 
-The unusual ones:
+The not-so-usual ones:
 
 [safeset](safeset) / [safeget](safeget) 
