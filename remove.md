@@ -4,5 +4,5 @@ This method deletes _keyName_ (and the value stored under it). The operation can
 
 EXAMPLES:
 
-* localDataStorage.remove( 'key1' )
-* localDataStorage.remove( 'key2' )
+* localData.remove( 'key1' )
+* localData.remove( 'safekey3' )
