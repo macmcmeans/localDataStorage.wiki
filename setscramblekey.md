@@ -10,4 +10,4 @@ EXAMPLES:
 * localDataStorage.setscramblekey( [1234] )
 * localDataStorage.setscramblekey( {'a':['1']} )
 
-The complement to this is [**getscramblekey**](get-scramble-key).
+The complement to this is [**getscramblekey**](getscramblekey).
