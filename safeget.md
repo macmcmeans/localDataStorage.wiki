@@ -1,6 +1,6 @@
 **localDataStorage.safeget( keyName, [user scramble key] )**
 
-This method retrieves the obfuscated value stored under _keyName_, and returns the original value and data type. (If an Array was stored then an Array would be returned back.) A [_user scramble key_](user-scramble-key) is optional. If omitted, the global scramble key will be transparently used.
+This method retrieves the obfuscated value stored under _keyName_, and returns the original value and data type. (If an Array was stored then an Array would be returned back.) A [_user scramble key_](user-scramble-key) is optional. If omitted, the [global scramble key](global-scramble-key) will be transparently used.
 
 EXAMPLES:
 * localDataStorage.safeget( 'safeKey1', [123456] )  -->  'obfuscated data here'
