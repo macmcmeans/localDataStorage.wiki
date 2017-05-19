@@ -2,6 +2,8 @@ To use localDataStorage--
 1. bring the code into your page (via <script> tags, direct copy, etc.)
 1. instantiate it with a meaningful prefix
 
+For example:
+
 ```
 <script type="application/javascript" src="localDataStorage-1.1.0.min.js"></script>
 ```
