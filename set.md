@@ -4,10 +4,10 @@ This method stores _value_ under _keyName_, where the key prefix is prepended to
 
 EXAMPLES:
 
-* localDataStorage.set( 'key1', 'Belgian' )
-* localDataStorage.set( 'key2', 1200.0047 )
-* localDataStorage.set( 'key3', true )
-* localDataStorage.set( 'key4', { 'RSK' : [1,3,5,7,9] } )
-* localDataStorage.set( 'key5', null )
+* localData.set( 'key1', 'Belgian' )
+* localData.set( 'key2', 1200.0047 )
+* localData.set( 'key3', true )
+* localData.set( 'key4', { 'RSK' : [1,3,5,7,9] } )
+* localData.set( 'key5', null )
 
 The complement to this is [**get**](get).
