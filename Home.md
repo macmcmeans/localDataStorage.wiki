@@ -3,3 +3,5 @@ As an interface for the HTML5 localStorage API, localDataStorage respects native
 The usual methods:
 
 [set](set) / [get](get) 
+
+[safeset](safeset) / [safeget](safeget) 
