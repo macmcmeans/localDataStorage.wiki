@@ -1,6 +1,8 @@
 **localDataStorage.set( keyName, value )**
 
-This method stores _value_ under _keyName_, where the key prefix is prepended to _keyName_. Data types are preserved and returned when retrieved.
+This method stores _value_ under _keyName_, creating a new key if necessary, where the key prefix is prepended to _keyName_. Data types are preserved and returned when retrieved.
+
+This will overwrite an existing _value_ for _keyName_. If this happens, the prior _value_ cannot be retrieved.
 
 EXAMPLES:
 
@@ -9,5 +11,6 @@ EXAMPLES:
 * localData.set( 'key3', true )
 * localData.set( 'key4', { 'RSK' : [1,3,5,7,9] } )
 * localData.set( 'key5', null )
+* localData.set( 'key5', 'null data' )
 
 The complement to this is [**get**](get).
