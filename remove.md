@@ -5,4 +5,4 @@ This method deletes _keyName_ (and the value stored under it). The operation can
 EXAMPLES:
 
 * localData.remove( 'key1' )
-* localData.remove( 'safekey3' )
+* localData.remove( 'safeKey3' )
