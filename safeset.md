@@ -8,9 +8,9 @@ Note that scramble keys and _values_ may be set to any data type and value.
 
 EXAMPLES:
 
-* localDataStorage.safeset( 'safeKey1', 'obfuscated data here', [123456] )
-* localDataStorage.safeset( 'safeKey2', 99.97, 'my secret scramble key' )
-* localDataStorage.safeset( 'safeKey3', new Date(), 6977221 )
-* localDataStorage.safeset( 'safeKey4', true, {'a':['1']} )
+* localData.safeset( 'safeKey1', 'obfuscated data here', [123456] )
+* localData.safeset( 'safeKey2', 99.97, 'my secret scramble key' )
+* localData.safeset( 'safeKey3', new Date(), 6977221 )
+* localData.safeset( 'safeKey4', true, {'a':['1']} )
 
 The complement to this is [**safeget**](safeget).
