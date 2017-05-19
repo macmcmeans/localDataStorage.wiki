@@ -4,14 +4,14 @@ It's easy to [get started](Getting-Started).
 
 &nbsp;
 
-The usual methods:
+### The usual methods:
 
 [set](set) / [get](get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](remove) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](clear) 
 
 
 &nbsp;
 
-The not-so-usual ones:
+### The not-so-usual ones:
 
 [safeset](safeset) / [safeget](safeget) 
 
