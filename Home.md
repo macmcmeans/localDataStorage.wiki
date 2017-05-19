@@ -6,7 +6,7 @@ It's easy to [get started](Getting-Started).
 
 The usual methods:
 
-[set](set) / [get](get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](remove) 
+[set](set) / [get](get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](remove) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](clear) 
 
 
 &nbsp;
