@@ -1,5 +1,7 @@
 As an interface for the HTML5 localStorage API, localDataStorage respects native data types, provides simple data scrambling, intelligently compresses string data, permits query by key as well as query by value, and facilitates shared storage segmentation in the same domain.
 
+It's easy to [get started](getting-started).
+
 &nbsp;
 
 The usual methods:
