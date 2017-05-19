@@ -1,3 +1,3 @@
-The **global scramble key** is an object used to obscure the plain value of a key, just like a user scramble key.
+The **global scramble key** is an object used to obscure the plain value of a key, just like a [user scramble key](user-scramble-key).
 
 The **global scramble key** can be any value and any of these objects: Array, Boolean, Date, Float, Integer, Object or String. It can be accessed via the setscramblekey / getscramblekey methods.
