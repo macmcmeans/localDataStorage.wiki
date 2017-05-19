@@ -14,3 +14,5 @@ The usual methods:
 The not-so-usual ones:
 
 [safeset](safeset) / [safeget](safeget) 
+
+[setscramblekey](setscramblekey) / [getscramblekey](getscramblekey)
