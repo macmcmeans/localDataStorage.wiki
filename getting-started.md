@@ -1,0 +1,17 @@
+To use localDataStorage--
+1. bring the code into your page (via <script> tags, direct copy, etc.)
+1. instantiate it with a meaningful prefix
+
+```
+<script type="application/javascript" src="localDataStorage-1.1.0.min.js"></script>
+```
+
+
+
+```
+<script>
+    var localData = localDataStorage( 'passphrase.life' );
+</script>
+```
+
+At this point all key names will have the prefix of **passphrase.life.** prepended to them (note the trailing period). 
