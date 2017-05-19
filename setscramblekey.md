@@ -5,9 +5,9 @@ This method sets the stored [global scramble key](global-scramble-key) to _value
 Note that scramble keys can be any value and of any data type.
 
 EXAMPLES:
-* localDataStorage.setscramblekey( 'scrambled keys' )
-* localDataStorage.setscramblekey( 99.97 )
-* localDataStorage.setscramblekey( [1234] )
-* localDataStorage.setscramblekey( {'a':['1']} )
+* localData.setscramblekey( 'scrambled keys' )
+* localData.setscramblekey( 99.97 )
+* localData.setscramblekey( [1234] )
+* localData.setscramblekey( {'a':['1']} )
 
 The complement to this is [**getscramblekey**](getscramblekey).
