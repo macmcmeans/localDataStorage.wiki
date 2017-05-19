@@ -4,4 +4,13 @@ This method stores _value_ under _keyName_, where the key prefix is prepended to
 
 While _value_ is obscured, it is not encrypted. This means, for example, that a _value_ is not padded to a certain amount to disguise its true length.
 
+Note that scramble keys and _values_ may be set to any data type and value.
+
+EXAMPLES:
+
+* localDataStorage.safeset( 'safeKey', 'obfuscated data here', [123456] )
+* localDataStorage.safeset( 'safeKey', 99.97, 'my secret scramble key' )
+* localDataStorage.safeset( 'safeKey', new Date(), 6977221 )
+* localDataStorage.safeset( 'safeKey', true, {'a':['1']} )
+
 The complement to this is [**safeget**](safeget).
