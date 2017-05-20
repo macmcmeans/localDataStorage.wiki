@@ -4,4 +4,4 @@ This method retrieves the value stored under _keyName_ and then immediately dele
 
 EXAMPLE:
 * localData.chopget( 'key1' ) &nbsp; --> &nbsp; 'Belgian'
-* localData.get( 'key1' ) &nbsp; --> undefined
+* localData.get( 'key1' ) &nbsp; --> &nbsp; undefined
