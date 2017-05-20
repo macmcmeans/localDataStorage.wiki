@@ -15,6 +15,6 @@ String type is used to represent textual data.
 **Object type**<br>
 Unlike primitives, Objects can be seen as a collection of properties. This includes Arrays and Dates. Along with primitives, the ability to use an Object to set a scramble key, or to set a key value, makes localDataStorage extremely robust. 
 
-Thus, a key's value can be any of the following "types": Array, Boolean, Date, Float, Integer, Null, Object or String.
+_**Thus, a key's value can be any of the following "types": Array, Boolean, Date, Float, Integer, Null, Object or String.**_
 
 Note: the native _Symbol_ and _Undefined_ types are not supported.
