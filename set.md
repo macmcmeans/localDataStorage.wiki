@@ -1,6 +1,6 @@
 **localDataStorage.set( keyName, value )**
 
-This method stores _value_ under _keyName_, creating a new key if necessary, where the key prefix is prepended to _keyName_. Data types are preserved and returned when retrieved.
+This method stores _value_ under _keyName_, creating a new key if necessary, where the key prefix is prepended to _keyName_. [Data types](Supported-Data-Types) are preserved and returned when retrieved.
 
 This will overwrite an existing _value_ for _keyName_. If this happens, the prior _value_ cannot be retrieved.
 
