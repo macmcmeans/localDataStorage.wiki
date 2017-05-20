@@ -1,0 +1,20 @@
+Unlike the HTML5 localStorage API, locaDataStorage lets you work with five of the seven existing javascript data types transparently, without conversion. This includes four of the primitive values (Boolean, Null, Number and String); and Objects.
+
+**Boolean type**<br>
+Boolean represents a logical entity and can have two values: true, and false.
+
+**Null type**<br>
+The Null type has exactly one value: null. It is often confused for, but is not the same as, the Undefined type. You might look at it like this: a variable set to **null** is _absent any value_ (but it **is** set), whereas a variable that is **undefined** is _non-initialized_. These are similar, sometimes overlapping, but not identical notions. For example,  attempts to retrieve a non-existing key in the native localStorage API return _null_. In localDataStorage a non-existing key is always returned as _undefined_.
+
+**Number type**<br>
+Technically, there is only one number type: the double-precision 64-bit binary format IEEE 754 value (number between -(2<sup>53</sup> -1) and 2<sup>53</sup> -1). Be that as it may, localDataStorage lets you read and write the pseudo-types of **Float** and **Integer** (both of them Numbers) as if they were bonafide primitives.
+
+**String type**<br>
+String type is used to represent textual data.
+
+**Object type**<br>
+Unlike primitives, Objects can be seen as a collection of properties. This includes Arrays and Dates. Along with primitives, the ability to use an Object to set a scramble key, or to set a key value, makes localDataStorage extremely robust. 
+
+Thus, a key's value can be any of the following "types": Array, Boolean, Date, Float, Integer, Null, Object or String.
+
+Note: the native _Symbol_ and _Undefined_ types are not supported.
