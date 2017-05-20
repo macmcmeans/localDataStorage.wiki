@@ -13,6 +13,10 @@ It's easy to [get started](Getting-Started).
 
 ### The not-so-usual ones:
 
+[chopget](chopget)
+
 [safeset](safeset) / [safeget](safeget) 
 
 [setscramblekey](setscramblekey) / [getscramblekey](getscramblekey)
+
+[softset](softset)
