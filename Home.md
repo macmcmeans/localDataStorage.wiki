@@ -11,7 +11,7 @@ If you want to include this in your next project, it's easy to [get started](Get
 
 &nbsp;
 
-### The not-so-usual ones:
+### And the esoteric ones:
 
 [chopget](chopget)
 
