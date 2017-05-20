@@ -2,7 +2,7 @@
 
 This method sets the stored [global scramble key](global-scramble-key) to _value_. 
 
-Note that scramble keys can be any value and of any data type.
+Note that scramble keys can be any value and of any [data type](Supported-Data-Types).
 
 EXAMPLES:
 * localData.setscramblekey( 'scrambled keys' )
