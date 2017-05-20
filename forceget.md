@@ -8,6 +8,6 @@ EXAMPLES:
 
 * localData.forceget( 'lsAPI-key1' ) &nbsp; --> &nbsp; 'string data'
 * localData.forceget( 'lsAPI-key2' ) &nbsp; --> &nbsp; '99.44'
-* localData.forceget( 'lsAPI-key3' ) &nbsp; --> &nbsp; '[1,3,5,7,9]'
+* localData.forceget( 'lsAPI-key3' ) &nbsp; --> &nbsp; '1,3,5,7,9'
 
 The complement to this is [**forceset**](forceset).
