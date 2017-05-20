@@ -6,6 +6,8 @@ Similar to the native localStorage.setItem method, key prefixing is nevertheless
 
 This will overwrite an existing _value_ for _keyName_. If this happens, the prior _value_ cannot be retrieved.
 
+Key values stored by this method can be retrieved using [get](get).
+
 EXAMPLES:
 
 * localData.forceset( 'lsAPI-key1', 'string data' )
