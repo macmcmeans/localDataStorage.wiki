@@ -15,7 +15,7 @@ If you want to include this in your next project, it's easy to [get started](Get
 
 [chopget](chopget)
 
-[forceset](forceset)
+[forceset](forceset) / [forceget](forceget)
 
 [safeset](safeset) / [safeget](safeget) 
 
