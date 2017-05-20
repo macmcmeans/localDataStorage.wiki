@@ -7,6 +7,6 @@ EXAMPLES:
 * localData.get( 'key2' ) &nbsp; --> &nbsp; 1200.0047
 * localData.get( 'key3' ) &nbsp; --> &nbsp; true
 * localData.get( 'key4' ) &nbsp; --> &nbsp; Object {RSK: Array(5)}
-* localData.get( 'key5' ) &nbsp; --> &nbsp; 'null data'
+* localData.get( 'key5' ) &nbsp; --> &nbsp; null
 
 The complement to this is [**set**](set).
