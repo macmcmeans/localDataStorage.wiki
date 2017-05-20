@@ -1,6 +1,6 @@
 **localDataStorage.softset( keyName, value )**
 
-This method stores _value_ under _keyName_, but will not overwrite an existing value. In other words, this can only create a new key, and will ignore an existing one.
+This method stores _value_ under _keyName_, but will not overwrite an existing value. In other words, this can only create a new (and unobfuscated) key, and will ignore all existing ones.
 
 EXAMPLES:
 * localData.set( 'key2', 1200.0047 )
