@@ -11,7 +11,6 @@ EXAMPLES:
 * localData.set( 'key3', true )
 * localData.set( 'key4', { 'RSK' : [1,3,5,7,9] } )
 * localData.set( 'key5', null )
-* localData.set( 'key5', 'null data' )
 
 The complement to this is [**get**](get).
 
