@@ -2,7 +2,7 @@
 
 Boolean check whether _value_ exists. The [data type](Supported-Data-Types) must match to return true.
 
-EXAMPLE:
+EXAMPLES:
 * localData.hasval( 1200.0047 ) &nbsp; --> &nbsp; true
 * localData.hasval( '1200.0047' ) &nbsp; --> &nbsp; false
 
