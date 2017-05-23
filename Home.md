@@ -17,6 +17,10 @@ If you want to include this in your next project, it's easy to [get started](Get
 
 [forceset](forceset) / [forceget](forceget)
 
+[haskey](haskey)
+
+[hasval](hasval)
+
 [safeset](safeset) / [safeget](safeget) 
 
 [setscramblekey](setscramblekey) / [getscramblekey](getscramblekey)
