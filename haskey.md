@@ -1,8 +1,8 @@
 **localDataStorage.haskey( keyName )**
 
-Boolean check whether _keyName _exists.
+Boolean check whether _keyName_ exists.
 
 EXAMPLE:
-* localData.haskey( 'key1' ) &nbsp; --> &nbsp; true
+* localData.haskey( 'key2' ) &nbsp; --> &nbsp; true
 
 To determine if a certain value exists in the store, use [**hasval**](hasval).
