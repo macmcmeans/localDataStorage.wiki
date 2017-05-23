@@ -14,4 +14,4 @@ EXAMPLES:
 
 The complement to this is [**forceget**](forceget).
 
-Key values stored by this method can also be retrieved using [get](get).
+(Key values stored by this method can also be retrieved using [get](get).)
