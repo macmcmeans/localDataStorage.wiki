@@ -1,6 +1,6 @@
 **localDataStorage.hasval( value )**
 
-Boolean check whether _value_ exists. Both the _value_ and the [data type](Supported-Data-Types) must match to return true.
+Boolean check whether _value_ exists. The [data type](Supported-Data-Types) must match to return true.
 
 EXAMPLE:
 * localData.hasval( 1200.0047 ) &nbsp; --> &nbsp; true
