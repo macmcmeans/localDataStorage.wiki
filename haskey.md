@@ -1,6 +1,6 @@
 **localDataStorage.haskey( keyName )**
 
-Boolean check whether _keyName_ exists.
+Boolean check whether _keyName_ exists. Returns true or false.
 
 EXAMPLE:
 * localData.haskey( 'key2' ) &nbsp; --> &nbsp; true
