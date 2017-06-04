@@ -6,23 +6,23 @@ If you want to include this in your next project, it's easy to [get started](Get
 
 ### The usual methods:
 
-[set](set) / [get](get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](remove) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](clear) 
+[set](.set) / [get](.get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](.remove) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](.clear) 
 
 
 &nbsp;
 
 ### And the esoteric ones:
 
-[chopget](chopget)
+[chopget](.chopget)
 
-[forceset](forceset) / [forceget](forceget)
+[forceset](.forceset) / [forceget](.forceget)
 
-[haskey](haskey)
+[haskey](.haskey)
 
-[hasval](hasval)
+[hasval](.hasval)
 
-[safeset](safeset) / [safeget](safeget) 
+[safeset](.safeset) / [safeget](.safeget) 
 
-[setscramblekey](setscramblekey) / [getscramblekey](getscramblekey)
+[setscramblekey](.setscramblekey) / [getscramblekey](.getscramblekey)
 
-[softset](softset)
+[softset](.softset)
