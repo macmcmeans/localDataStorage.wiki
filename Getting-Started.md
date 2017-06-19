@@ -5,7 +5,7 @@ To use localDataStorage--
 For example:
 
 ```
-<script type="application/javascript" src="localDataStorage-1.1.0.min.js"></script>
+<script type="application/javascript" src="localDataStorage-1.2.0.min.js"></script>
 ```
 
 
