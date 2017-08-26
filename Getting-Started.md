@@ -1,3 +1,5 @@
+The code is contained in one JavaScript file, which creates a single constructor function called **localDataStorage** in the global scope.
+
 To use localDataStorage--
 1. bring the code into your page (via <script> tags, direct copy, etc.)
 1. instantiate it with a meaningful prefix
