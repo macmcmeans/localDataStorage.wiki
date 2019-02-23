@@ -1,6 +1,6 @@
 As an interface for the HTML5 localStorage API, localDataStorage respects native [data types](Supported-Data-Types), provides simple data scrambling, intelligently compresses string data, permits [query by key](.haskey) as well as [query by value](.hasval), and facilitates shared storage segmentation in the same domain.
 
-Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
+Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity using localDataStorage. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
 
 Both the keyname and its value are case-sensitive. The localDataStorage wrapper can be considered a superset of web storage.
 
