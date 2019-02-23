@@ -18,4 +18,4 @@ For example:
 </script>
 ```
 
-At this point all key names will have the prefix of **passphrase.life.** prepended to them (note the trailing period). 
+At this point all key names will have the prefix of **passphrase.life.** prepended to them (note the trailing period), so the using localData.set. 
