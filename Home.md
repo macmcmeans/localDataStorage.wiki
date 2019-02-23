@@ -2,6 +2,8 @@ As an interface for the HTML5 localStorage API, localDataStorage respects native
 
 Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
 
+Both the keyname and its value are case-sensitive.
+
 If you want to include this in your next project, it's easy to [get started](Getting-Started).
 
 &nbsp;
