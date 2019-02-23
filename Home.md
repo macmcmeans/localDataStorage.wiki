@@ -4,7 +4,7 @@ Because JavaScript is running in a single thread in the browser, there are no ra
 
 Both the keyname and its value are case-sensitive. The localDataStorage wrapper can be considered a superset of web storage.
 
-If you want to include this in your next project, it's easy to [get started](Getting-Started).
+When you want to include this in your next project, it's easy to [get started](Getting-Started).
 
 &nbsp;
 
