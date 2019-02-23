@@ -4,4 +4,4 @@ The origins https://PrismCipher.com and http://PrismCipher.com cannot share the 
 
 For example, you could instantiate [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) for the old project, and create another instance for the new project, both in the same origin using different key prefixes. Done once, it's [easy to setup](Getting-Started) and requires no further maintenance.
 
-The key prefix is only used when creating localDataStorage, and is not used when setting/getting keys.
+No matter which key prefix you choose, it's only used when creating localDataStorage, not used when setting/getting keys.
