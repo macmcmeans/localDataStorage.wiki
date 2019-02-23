@@ -1,4 +1,4 @@
-A **user scramble key** is used to obscure the plain value of a key, and must be explicitly set with each method requiring it.
+A **user scramble key** is used to obscure the plain value of a key, and must be explicitly set with each method requiring it. Optionally, the [global scramble key](global-scramble-key) will be used in data obfuscation methods where the **user scramble key** is not explicitly declared.
 
 While key values are typically stored and retrieved as strings in localStorage, with localDataStorage a key value can be one of eight [types](Supported-Data-Types). Likewise, a **user scramble key** can be an Array, Boolean, Date, Float, Integer, Null, Object or... a typical String type..
 
