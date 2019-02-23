@@ -18,4 +18,4 @@ For example:
 </script>
 ```
 
-At this point all key names will have the prefix of **passphrase.life.** prepended to them (note the trailing period), so the using localData.set. 
+At this point all key names will have the prefix of **passphrase.life.** prepended to them (note the trailing period), so calling _localData.[set](.set)( 'authorName', 'Mac' )_ will store the **authorName** key as **passphrase.life.authorName**.
