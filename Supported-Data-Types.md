@@ -1,4 +1,4 @@
-Unlike the HTML5 localStorage API, [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) lets you work with five of the seven existing javascript data types transparently, without conversion. This includes four of the primitive values (_Boolean_, _Null_, _Number_ and _String_), as well as _Objects_.
+Unlike the HTML5 localStorage API, [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) lets you transparently work with five of the seven existing javascript data types without conversion. This includes four of the primitive values (_Boolean_, _Null_, _Number_ and _String_), as well as _Objects_.
 
 **Boolean type**<br>
 Boolean represents a logical entity and can have two values: true, and false.
