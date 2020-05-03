@@ -12,7 +12,7 @@ When no switches are used, standard output will be sent to the console, but warn
 
 EXAMPLES:
 
-_To show standard output, ignoring any warnings_
-* z = localDataStorage( 'mac' );
+_To show standard output, ignoring any warnings_<br>
+* z = localDataStorage( 'mac' );<br>
 --> localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).
 
