@@ -8,11 +8,7 @@ For example:
 
 ```
 <script src="localDataStorage-1.3.0.min.js"></script>
-```
 
-
-
-```
 <script>
     var localData = localDataStorage( 'passphrase.life' );
 </script>
