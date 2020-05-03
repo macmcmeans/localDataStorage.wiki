@@ -4,6 +4,8 @@ To use [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki)--
 1. bring the code into your page (via <script> tags, direct copy, etc.)
 1. instantiate it with a meaningful prefix
 
+The generic call would be something like this: **localDataStorage( _prefix_, _switch_ );**
+
 For example:
 
 ```
