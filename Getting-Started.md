@@ -16,4 +16,4 @@ For example:
 
 At this point all key names will have the prefix **passphrase.life.** prepended to them (note the trailing period), so calling _[set](.set)( 'authorName', 'Mac' )_ will store the **authorName** key as **passphrase.life.authorName** internally.
 
-To control how localDataStorage starts up, you may specify some switches.
+To control how localDataStorage starts up, you may specify some [switches](https://github.com/macmcmeans/localDataStorage/wiki/Switches).
