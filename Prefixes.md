@@ -1,15 +1,16 @@
-Prefixes are the only thing that helps keep your storage keys from being overwritten by someone else's use of localStorage. Prefixes also let you instantiate more than one copy of localDataStorage and use the same keys with each, provided the prefixes are unique among them.
+Prefixes are the only thing that help keep your storage keys from being overwritten by someone else's use of localStorage. Prefixes also let you instantiate more than one copy of localDataStorage and use the same keys with each, provided you specify unique values.
 
 Prefixes are strongly encouraged, but are not mandatory. They are specified when localDataStorage starts up.
 
 EXAMPLES:
+
 _Start the software specifying a prefix_<br>
 z = localDataStorage( 'mac' ); --><br>
 localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).
 
 _Start the software forcing no prefix_<br>
 z = localDataStorage( '' ); --><br>
-Empty prefix given (), but a usable prefix is __strongly recommended__ to organize keys!<br>
+Empty prefix given (), but a usable prefix is strongly recommended to organize keys!<br>
 localDataStorage instantiated. The specified prefix () adds 0 bytes to every key name (stored using 0 bytes).
 
 _Start the software getting a random prefix_<br>
