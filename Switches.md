@@ -11,6 +11,7 @@ In warn mode, the software will first check if the specified prefix has already 
 When no switches are used, standard output will be sent to the console, but warnings will not appear even if they exist.
 
 EXAMPLES:
+
 _To show standard output, ignoring any warnings_
 * z = localDataStorage( 'mac' );
 --> localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).
