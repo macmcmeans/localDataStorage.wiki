@@ -1,7 +1,7 @@
 Unlike the HTML5 localStorage API, [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) lets you transparently work with five of the seven existing javascript data types without conversion. This includes four of the primitive values (_Boolean_, _Null_, _Number_ and _String_), as well as _Objects_.
 
 **Boolean type**<br>
-Boolean represents a logical entity and can have two values: true, and false.
+Boolean represents a logical entity and can have two values: true or false.
 
 **Null type**<br>
 The Null type has exactly one value: null. It is often confused for, but is not the same as, the Undefined type. You might look at it like this: a variable set to **null** is _absent any value_ (but it **is** set), whereas a variable that is **undefined** is _non-initialized_. These are similar, sometimes overlapping, but not identical notions. For example,  attempts to retrieve a non-existing key in the native localStorage API return _null_. In localDataStorage a non-existing key is always returned as _undefined_.
