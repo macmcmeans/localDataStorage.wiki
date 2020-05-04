@@ -24,4 +24,4 @@ localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to e
 _Show no output whatsoever_<br>
 * z = localDataStorage( 'mac', '/q' ); -->
 
-When starting localDataStorage, you may specify the data store key [prefix](https://github.com/macmcmeans/localDataStorage/wiki/Prefixes).
+When [starting localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki/Getting-Started), you may specify the data store key [prefix](https://github.com/macmcmeans/localDataStorage/wiki/Prefixes).
