@@ -25,6 +25,8 @@ When you want to include this in your next project, it's easy to [get started](G
 
 [hasval](.hasval)
 
+[rename](.rename)
+
 [safeset](.safeset) / [safeget](.safeget) 
 
 [setscramblekey](.setscramblekey) / [getscramblekey](.getscramblekey)
