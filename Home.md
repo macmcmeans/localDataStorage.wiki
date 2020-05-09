@@ -8,7 +8,7 @@ When you want to include this in your next project, it's easy to [get started](G
 
 &nbsp;
 
-### The usual methods:
+### The usual suspects:
 
 [set](.set) / [get](.get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](.remove) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](.clear) 
 
