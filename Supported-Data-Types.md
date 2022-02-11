@@ -4,7 +4,7 @@ Unlike the HTML5 localStorage API that stores only strings, [localDataStorage](h
 Boolean represents a logical entity and can have two values: true or false.
 
 **Null type**<br>
-The Null type has exactly one value: null. It is often confused for, but is not the same as, the Undefined type. You might look at it like this: a variable set to **null** is _absent any value_ (but it **is** set), whereas a variable that is **undefined** is _non-initialized_. These are similar, sometimes overlapping, but not identical notions. For example, attempts to retrieve a non-existing key in the native localStorage API return _null_, which is slightly misleading. In localDataStorage, calling a non-existing key always returns _undefined_, because.
+The Null type has exactly one value: null. It is often confused for, but is not the same as, the Undefined type. You might look at it like this: a variable set to **null** is _absent any value_ (but it **is** set), whereas a variable that is **undefined** is _non-initialized_. These are similar, sometimes overlapping, but not identical notions. For example, attempts to retrieve a non-existing key in the native localStorage API return _null_, which is slightly misleading. In localDataStorage, calling a non-existing key always returns _undefined_ because the key is not present and obviously has no value set.
 
 **Number type**<br>
 Technically, there is only one number type: the double-precision 64-bit binary format IEEE 754 value (number between -(2<sup>53</sup> -1) and 2<sup>53</sup> -1). Be that as it may, localDataStorage lets you read/write/test the pseudo-types of **Float** and **Integer** (both of them Numbers) as if they were bonafide primitives.
