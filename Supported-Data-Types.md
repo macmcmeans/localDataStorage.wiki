@@ -17,4 +17,4 @@ Unlike primitives, Objects can be seen as a collection of properties. This inclu
 
 _**Thus, a key's value can be any of the following "types": Array, Boolean, Date, Float, Integer, Null, Object or String.**_
 
-Note: the native _Symbol_, _Undefined_ and _BigInt types are not supported.
+Note: the native _Symbol_, _Undefined_ and _BigInt_ types are not supported.
