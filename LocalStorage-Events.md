@@ -36,5 +36,6 @@ The following methods may trigger a change event:<br>
 [forceset](.forceset)<br>
 [rename](.rename)<br>
 [safeset](.safeset)<br>
+[set](.set)<br>
 [softset](.softset)<br>
 [remove](.remove)
