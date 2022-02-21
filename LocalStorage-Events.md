@@ -30,7 +30,7 @@ document.addEventListener(
 );
 ```
 
-The following methods may trigger a change event:
+The following methods may trigger a change event:<br>
 [chopget](.chopget)<br>
 [clear](.clear)<br>
 [forceset](.forceset)<br>
