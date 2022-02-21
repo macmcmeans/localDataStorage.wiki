@@ -31,10 +31,10 @@ document.addEventListener(
 ```
 
 The following methods may trigger a change event:
-[chopget](.chopget)
-[clear](.clear)
-[forceset](.forceset)
-[rename](.rename)
-[safeset](.safeset)
-[softset](.softset)
+[chopget](.chopget)<br>
+[clear](.clear)<br>
+[forceset](.forceset)<br>
+[rename](.rename)<br>
+[safeset](.safeset)<br>
+[softset](.softset)<br>
 [remove](.remove)
