@@ -1,4 +1,4 @@
-Prefixes are the only thing that help keep your storage keys from being overwritten by someone else's use of localStorage. Prefixes also let you instantiate more than one copy of localDataStorage and use the same keys with each, provided you specify unique values.
+When on the same domain, prefixes are the only thing that help keep your storage keys from being overwritten by someone else's use of localStorage. Prefixes also let you instantiate more than one copy of localDataStorage and use the same keys with each, provided you specify unique values.
 
 Prefixes are strongly encouraged, but are not mandatory. They are specified when localDataStorage starts up.
 
