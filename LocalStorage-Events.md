@@ -22,9 +22,19 @@ function nowICanSeeLocalStorageChangeEvents( e ) {
     );
 };
 
-// attaching an event listener to our custom event
+// attach an event listener to our custom event
 document.addEventListener(
     "localDataStorage"
     , nowICanSeeLocalStorageChangeEvents
     , false
 );
+```
+
+The following methods may trigger a change event:
+[chopget](.chopget)
+[clear](.clear)
+[forceset](.forceset)
+[rename](.rename)
+[safeset](.safeset)
+[softset](.softset)
+[remove](.remove)
