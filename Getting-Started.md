@@ -9,7 +9,11 @@ The generic call would look something like **localDataStorage( [prefix](https://
 For example:
 
 ```
-<script src="https://cdn.jsdelivr.net/gh/macmcmeans/localDataStorage@1.3.1/localDataStorage-1.3.1.min.js"></script>
+<script
+    src="https://cdn.jsdelivr.net/gh/macmcmeans/localDataStorage@1.3.1/localDataStorage-1.3.1.min.js"
+    integrity="sha384-Rc8gyCOHcneAsNwEsjnQQLQ6JSS0ZBgZxwr2Qh7z4Knfd5O5GLnD5sm6WSCYKv+2"
+    crossorigin="anonymous"
+></script>
 
 <script>
     var localData = localDataStorage( 'passphrase.life' );
