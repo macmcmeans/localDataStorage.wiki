@@ -2,4 +2,4 @@ The **global scramble key** is used to obscure the plain value of a key, the sam
 
 The **global scramble key** can be any value and any of the [various supported types](Supported-Data-Types). It can be accessed via the [setscramblekey](setscramblekey) / [getscramblekey](getscramblekey) methods.
 
-This scramble key can be handy for use across an entire project, when there's no need to set scramble keys for individual read and write operations.
+This scramble key can be handy for use across an entire project, when the requirement does not include a need to set scramble keys for individual read and write operations.
