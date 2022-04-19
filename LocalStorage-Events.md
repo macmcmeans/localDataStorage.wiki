@@ -30,4 +30,4 @@ document.addEventListener(
 );
 ```
 
-The following methods may trigger a change event: [chopget](.chopget), [clear](.clear), [forceset](.forceset), [rename](.rename), [safeset](.safeset), [set](.set), [softset](.softset) and [remove](.remove).
+The following methods may trigger a change event: [chopget](.chopget), [clear](.clear), [forceset](.forceset), [remove](.remove), [rename](.rename), [safeset](.safeset), [set](.set) and [softset](.softset).
