@@ -1,4 +1,4 @@
-Since the data held in localStorage is always viewable, you may opt to obscure key values using lightweight **data scrambling**. This is not encryption, merely obfuscation, and is easily implemented using a [global scramble key](Global-Scramble-Key). Alternatively, for higher protection you may set a [user scramble key](User-Scramble-Key) on a per key basis when placing data into the store.
+Since the data held in localStorage is always viewable, you may opt to obscure key values using lightweight **data scrambling**. This is not encryption, merely obfuscation, and is easily implemented using a [global scramble key](Global-Scramble-Key). Alternatively, for higher protection you may set a [user scramble key](User-Scramble-Key) on a per key basis when placing sensitive data into the store.
 
 While not technically encryption, data scrambling is however quite robust. As such, there is no way to retrieve the original value from a key that's been scrambled in the event the scramble key become lost or forgotten. Likewise, it is impossible to get the original value from a [renamed](.rename) key. The difference between plain and scrambled data is shown below.
 
