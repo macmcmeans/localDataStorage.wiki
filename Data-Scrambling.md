@@ -22,4 +22,4 @@ _Setting the key with an explicit user scramble key_<br>
 
 <br>
 
-NOTE: The Health Insurance Portability and Accountability Act from 1996 (HIPAA) creates [strict rules](https://www.law.cornell.edu/cfr/text/45/part-164/subpart-C) about how to store Protected Health Information (PHI). In section (a)(2)(iv) of [45 CFR 164.312](https://www.law.cornell.edu/cfr/text/45/164.312) it states that PHI (data at rest) must be encrypted. Since __data scrambling__ is not encryption, do not use it to store PHI.
+NOTE: The Health Insurance Portability and Accountability Act from 1996 (HIPAA) creates [strict rules](https://www.law.cornell.edu/cfr/text/45/part-164/subpart-C) about how to store Protected Health Information (PHI). In section (a)(2)(iv) of [45 CFR 164.312](https://www.law.cornell.edu/cfr/text/45/164.312), it states that PHI (data at rest) must be encrypted. Since __data scrambling__ is not encryption, do not use it to store PHI.
