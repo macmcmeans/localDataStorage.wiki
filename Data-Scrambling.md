@@ -1,6 +1,6 @@
-Since the data held in localStorage is always viewable, you may opt to obscure key values using lightweight __Data Scrambling__. This is not encryption, merely obfuscation, and is easily implemented using a [global scramble key](Global-Scramble-Key). Alternatively, for higher protection you may set a [user scramble key](User-Scramble-Key) on a per key basis when placing sensitive data into the store.
+Since the data held in localStorage is always viewable, you may opt to obscure key values using lightweight __data scrambling__. This is not encryption, merely obfuscation, and is easily implemented using a [global scramble key](Global-Scramble-Key). Alternatively, for higher protection you may set a [user scramble key](User-Scramble-Key) on a per key basis when placing sensitive data into the store.
 
-While not technically encryption, __Data Scrambling__ is still quite robust. As such, there is no way to retrieve the original value from a key that's been scrambled in the event the scramble key is lost or forgotten. Likewise, it is impossible to get the original value from a [renamed](.rename) key. The difference between plain and scrambled data is shown below.
+While not technically encrypted, __scrambled data__ is still quite robust, and is designed to be secure against guessing and arbitrary reconstruction. As such, there is no way to retrieve the original value from a key that's been scrambled in the event the scramble key is lost or forgotten. Likewise, it is impossible to get the original value from a key that's been scrambled and subsequently [renamed](.rename). The difference between plain and scrambled data is shown below.
 
 EXAMPLES:
 
@@ -22,4 +22,4 @@ _Setting the key with an explicit user scramble key_<br>
 
 <br>
 
-NOTE: the Health Insurance Portability and Accountability Act from 1996 (HIPAA) creates [strict rules](https://www.law.cornell.edu/cfr/text/45/part-164/subpart-C) about how to store Protected Health Information (PHI). In section (a)(2)(iv) of [45 CFR 164.312](https://www.law.cornell.edu/cfr/text/45/164.312) it states that PHI (data at rest) must be encrypted. Since __Data Scrambling__ is not encryption, do not use it to store PHI.
+NOTE: the Health Insurance Portability and Accountability Act from 1996 (HIPAA) creates [strict rules](https://www.law.cornell.edu/cfr/text/45/part-164/subpart-C) about how to store Protected Health Information (PHI). In section (a)(2)(iv) of [45 CFR 164.312](https://www.law.cornell.edu/cfr/text/45/164.312) it states that PHI (data at rest) must be encrypted. Since __data scrambling__ is not encryption, do not use it to store PHI.
