@@ -4,7 +4,7 @@ By dispatching custom events, localDataStorage fires on storage key value change
 
 The following code shows everything the event reports:
 
-```
+```js
 // the function to call to catch emitted data
 function nowICanSeeLocalStorageChangeEvents( e ) {
     console.log(
