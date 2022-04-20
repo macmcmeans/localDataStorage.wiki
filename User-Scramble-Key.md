@@ -4,4 +4,4 @@ While key values are typically stored and retrieved as strings in localStorage, 
 
 **User scramble keys** are neither stored nor recorded, while the [global scramble key](global-scramble-key) is accessible and stored in the API.
 
-Any key's value that was obfuscated with a scramble key can only be retrieved using the same key, and if forgotten, cannot successfully be retrieved at all.
+Any key's value that was obfuscated with a scramble key can only be retrieved using the same key, and if lost or forgotten, cannot be retrieved at all.
