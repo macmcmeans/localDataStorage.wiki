@@ -18,6 +18,6 @@ This type represents textual data.
 **Object type**<br>
 Unlike primitives, **Objects** can be seen as a collection of properties. This includes **Arrays** and **Dates**. Along with primitives, the ability to use an Object to set a scramble key, or to set a key value, makes localDataStorage extremely robust. 
 
-_**Thus, a key's value can be any of the following "types": Array, BigInt, Boolean, Date, Float, Integer, null, Object or String.**_
+_**Thus, a key's value can be any of the following nine "types": Array, BigInt, Boolean, Date, Float, Integer, null, Object or String.**_
 
 Note: The native _Symbol_ and _undefined_ types are not supported.
