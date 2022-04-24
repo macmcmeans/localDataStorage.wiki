@@ -1,10 +1,12 @@
-As an interface for the HTML5 localStorage API, localDataStorage lets you [set](.set) and [get](.get) keys while respecting native [data types](Supported-Data-Types), provides simple [data scrambling](Data-Scrambling), intelligently [compresses string data](String-Compression), permits [query by key (name)](.haskey) as well as [query by (key) value](.hasval), and facilitates shared storage [segmentation](Storage-Segmentation) in the same domain.
+As an interface for the HTML5 localStorage API, **localDataStorage** lets you [set](.set) and [get](.get) keys while respecting native [data types](Supported-Data-Types), provides simple [data scrambling](Data-Scrambling), intelligently [compresses string data](String-Compression), permits [query by key (name)](.haskey) as well as [query by (key) value](.hasval), and facilitates shared storage [segmentation](Storage-Segmentation) in the same domain.
 
-Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity using localDataStorage. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
+Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity using **localDataStorage**. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
 
-Both the keyname and its value are case-sensitive. The localDataStorage wrapper can be considered a superset of web storage, and it fires its own [change events](LocalStorage-Events).
+Both the keyname and its value are case-sensitive. The **localDataStorage** wrapper can be considered a superset of web storage, and it fires its own [change events](LocalStorage-Events).
 
-When you want to include this in your next project, it's easy to [get started](Getting-Started).
+Data created under this software is considered to be generally incompatible with the HTML5 localStorage API. While keys can still be read (using _getItem_), the default string values returned by localStorage won't make much sense. 
+
+When you're ready to include this in your next project, it's easy to [get started](Getting-Started).
 
 &nbsp;
 
