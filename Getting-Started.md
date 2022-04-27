@@ -17,9 +17,55 @@ For example:
 
 <script>
     const lds = localDataStorage( 'passphrase.life' );
+    
+    // create a handy Array Key
+    > lds.set( 'authorName', ['Mac'] );
+ 
+    // check storage requirements for the key's value
+    > lds.valbytes( 'authorName' );
+    '6 bytes'
+
+    // query the data type
+    > lds.showtype( 'authorName' );
+    'array'
+
+    // explicitly check the data type
+    > lds.isarray( 'authorName' );
+    true
+
+    // add another value to the key
+    > lds.push( 'authorName', 'McMeans' );
+   
+    // rename the key
+    > lds.rename( 'authorName', 'author' );
+
+    // get the key's value
+    > lds.get( 'author' );
+    ['Mac', 'McMeans']
+    
+    // check the Array Key for a certain value
+    >lds.contains( 'author', 'Mac' );
+    true
+
+    // prepend value to key (at start of array)
+    > lds.push( 'author', 'Big', 1 );
+
+    // get the updated value
+    > lds.get( 'author' );
+    ['Big', 'Mac', 'McMeans']
+ 
+    // rename an element (at 2nd index)
+    > lds.poke( 'author', 'William', 2 );
+    
+    // yank an element (using value literal);
+    > lds.pull( 'author', 'Big' );
+
+    // get the latest value
+    > lds.get( 'author' );
+    ['William', 'McMeans']
 </script>
 ```
 
-At this point all key names will have the prefix **passphrase.life.** prepended to them (note the trailing period), so calling _[set](.set)( 'authorName', 'Mac' )_ will store the **authorName** key as **passphrase.life.authorName** internally with a value of **Mac**.
+At this point all key names will have the prefix **passphrase.life.** prepended to them (note the trailing period), so calling _[set](.set)( 'authorName', ['Mac'] )_ will store the **authorName** Array Key as **passphrase.life.authorName** internally with a value of **['Mac']**.
 
 To control how localDataStorage starts up, you may use a few [switches](https://github.com/macmcmeans/localDataStorage/wiki/Switches). You should specify a [prefix](https://github.com/macmcmeans/localDataStorage/wiki/Prefixes) to prevent storage contamination.
