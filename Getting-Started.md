@@ -2,7 +2,7 @@ The code is contained in one JavaScript file, designed against [Christian Heilma
 
 To use [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki)--
 1. bring the code into your page (via <script> tags, direct copy, etc.)
-1. instantiate it with a meaningful prefix (which provides namespacing)
+1. instantiate it with a meaningful prefix (to provide namespacing)
 
 The generic call would look something like **localDataStorage( [prefix](https://github.com/macmcmeans/localDataStorage/wiki/Prefixes), [switch](https://github.com/macmcmeans/localDataStorage/wiki/Switches) )**.
 
