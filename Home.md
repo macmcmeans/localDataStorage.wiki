@@ -19,16 +19,20 @@ When you're ready to include this in your next project, it's easy to [get starte
 
 ### The esoteric ones:
 
-[chopget](.chopget)
-
+**Bypass**:<br>
 [forceset](.forceset) / [forceget](.forceget)
 
+**General query**:<br>
 [haskey](.haskey), [hastype](.hastype), [hasval](.hasval)
 
-[rename](.rename)
-
+**Security**:<br>
 [safeset](.safeset) / [safeget](.safeget) 
 
 [setscramblekey](.setscramblekey) / [getscramblekey](.getscramblekey)
+
+**Utility**:<br>
+[chopget](.chopget)
+
+[rename](.rename)
 
 [softset](.softset)
