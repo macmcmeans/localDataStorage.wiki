@@ -25,6 +25,8 @@ When you're ready to include this in your next project, it's easy to [get starte
 
 [haskey](.haskey)
 
+[hastype](.hastype)
+
 [hasval](.hasval)
 
 [rename](.rename)
