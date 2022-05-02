@@ -23,11 +23,7 @@ When you're ready to include this in your next project, it's easy to [get starte
 
 [forceset](.forceset) / [forceget](.forceget)
 
-[haskey](.haskey)
-
-[hastype](.hastype)
-
-[hasval](.hasval)
+[haskey](.haskey), [hastype](.hastype) & [hasval](.hasval)
 
 [rename](.rename)
 
