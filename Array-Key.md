@@ -1,0 +1,3 @@
+An **Array Key** is a specific key type whose value is [array](Supported-Data-Types), and as such is quite handy for managing simple data. Array Keys have dedicated methods that make it easy to add, delete and locate specific elements within the key. This mitigates the need to employ this logic in your code.
+
+The following methods are specific to **Array Keys**: [contains](.contains), [pull](.pull), [pullall](.pullall), [push](.push) and [where](.where).  
