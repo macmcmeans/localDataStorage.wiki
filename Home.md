@@ -1,6 +1,6 @@
 As an interface for the HTML5 localStorage API, **localDataStorage** 1) lets you [set](.set) and [get](.get) keys while respecting native [data types](Supported-Data-Types), 2) provides simple [data scrambling](Data-Scrambling), 3) intelligently [compresses string data](String-Compression),  4) permits [query by key (name)](.haskey) as well as [query by (key) value](.hasval), and 5) facilitates shared storage [segmentation](Storage-Segmentation) in the same domain.
 
-[Array Keys](Array-Key) are a dedicated key type that facilitates working with array data in localStorage.
+[Array Keys](Array-Key) are a dedicated key type making it easy to work with array data in localStorage.
 
 Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity using **localDataStorage**. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
 
