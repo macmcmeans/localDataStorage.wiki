@@ -6,7 +6,7 @@ The following code shows everything the event reports:
 
 ```js
 // the function to call to catch emitted data
-function nowICanSeeLocalStorageChangeEvents( e ) {
+const nowICanSeeLocalStorageChangeEvents = function( e ) {
     console.log(
         "subscriber: " + e.currentTarget.nodeName + "\n" +
         "timestamp: "  + e.detail.timestamp       + " (" + new Date( e.detail.timestamp ) + ")" + "\n" +
