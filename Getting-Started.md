@@ -1,4 +1,4 @@
-The code is contained in one JavaScript file, designed against [Christian Heilmann’s Revealing Module pattern](https://christianheilmann.com/2007/08/22/again-with-the-module-pattern-reveal-something-to-the-world/). It returns an Immediately Invoked Function Expression ([IIFE](https://en.wikipedia.org/wiki/Immediately_invoked_function_expression)) to create a local scope for all methods and variables in order to avoid polluting the global scope.
+The code is contained in one JavaScript file, designed against [Christian Heilmann’s Revealing Module pattern](https://christianheilmann.com/2007/08/22/again-with-the-module-pattern-reveal-something-to-the-world/). It returns an Immediately Invoked Function Expression ([IIFE](https://en.wikipedia.org/wiki/Immediately_invoked_function_expression)) that creates an isolated local scope for all methods and variables to prevent polluting the global scope.
 
 To use [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki)--
 1. bring the code into your page (via <script> tags, direct copy, etc.)
