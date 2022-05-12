@@ -14,7 +14,7 @@ When you're ready to include this in your next project, it's easy to [get starte
 
 ### The usual suspects:
 
-[set](.set) / [get](.get)[clear](.clear) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [key](.key) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](.remove) 
+[set](.set) / [get](.get) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [clear](.clear) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [key](.key) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [remove](.remove) 
 
 
 &nbsp;
