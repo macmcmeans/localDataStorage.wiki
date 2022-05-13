@@ -9,7 +9,8 @@ The following code shows everything the event reports:
 const nowICanSeeLocalStorageChangeEvents = function( e ) {
     console.log(
         "subscriber: " + e.currentTarget.nodeName + "\n" +
-        "timestamp: "  + e.detail.timestamp       + " (" + new Date( e.detail.timestamp ) + ")" + "\n" +
+        "date: "       + e.detail.date            + "\n" +
+        "timestamp: "  + e.detail.timestamp       + "\n" +
         "prefix: "     + e.detail.prefix          + "\n" +
         "message: "    + e.detail.message         + "\n" +
         "method: "     + e.detail.method          + "\n" +
@@ -20,7 +21,7 @@ const nowICanSeeLocalStorageChangeEvents = function( e ) {
         "old type: "   + e.detail.oldtype         + "\n" +
         "new type: "   + e.detail.newtype
     );
-};
+}
 
 // attach an event listener to our custom event
 document.addEventListener(
