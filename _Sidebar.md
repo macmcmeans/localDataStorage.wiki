@@ -22,3 +22,11 @@
 
 **Utility**:<br>
 [chopget](.chopget) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
+
+### Properties:
+
+[length](.length)
+
+
+[version](.version)
+
