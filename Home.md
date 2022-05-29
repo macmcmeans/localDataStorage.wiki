@@ -8,4 +8,4 @@ Both the keyname and its value are case-sensitive. The **localDataStorage** wrap
 
 Data created under this software is considered to be generally incompatible with the HTML5 localStorage API. Keys can still be read (using _getItem_), but since **localDataStorage** handles so much more than just strings, the default string values returned by localStorage won't make much sense. 
 
-When you're ready to include this in your next project, it's easy to [get started](Getting-Started).
+When you're ready to include this in your next project, it's [easy to get started](Getting-Started).
