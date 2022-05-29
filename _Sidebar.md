@@ -7,7 +7,7 @@
 ### The esoteric ones:
 
 **Array Keys**:<br>
-[push](.push) / [pull](.pull), [pullall](.pullall) &nbsp; &nbsp; &nbsp; &nbsp; [poke](.poke) &nbsp; &nbsp; &nbsp; &nbsp; [contains](.contains) &nbsp; &nbsp; &nbsp; &nbsp; [where](.where)
+[push](.push) / [pull](.pull), [pullall](.pullall) &nbsp; &nbsp; &nbsp; [poke](.poke) &nbsp; &nbsp; &nbsp; [contains](.contains) &nbsp; &nbsp; &nbsp; [where](.where)
 
 **Bypass**:<br>
 [forceset](.forceset) / [forceget](.forceget)
