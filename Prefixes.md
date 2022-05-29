@@ -21,6 +21,6 @@ localDataStorage instantiated. Your specified prefix () adds 0 bytes to every ke
 _Start the software getting a random prefix_<br>
 z = localDataStorage(); --><br>
 No prefix specified. Creating a _random_ prefix --> **1588540882487:252103633**.<br>
-localDataStorage instantiated. Your random prefix (**1588540882487:252103633.**) adds 24 bytes to every key name (stored using 48 bytes).
+localDataStorage instantiated. The random prefix (**1588540882487:252103633.**) adds 24 bytes to every key name (stored using 48 bytes).
 
 When [starting localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki/Getting-Started), you may also use a few [switches](https://github.com/macmcmeans/localDataStorage/wiki/Switches).
