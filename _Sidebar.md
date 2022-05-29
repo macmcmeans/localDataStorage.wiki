@@ -23,6 +23,9 @@
 **Utility**:<br>
 [chopget](.chopget) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
 
+**Management**:<br>
+[keys](.keys)
+
 &nbsp;
 
 ### Properties:
