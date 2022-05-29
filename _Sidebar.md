@@ -30,7 +30,5 @@
 
 ### Properties:
 
-[length](.length)<br>
-
-[version](.version)
+[length](.length) &nbsp; &nbsp; &nbsp; [version](.version)
 
