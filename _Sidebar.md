@@ -12,6 +12,12 @@
 **Bypass**:<br>
 [forceset](.forceset)/[forceget](.forceget)
 
+**Data Transfer**:<br>
+[import](.import)/[export](.export) 
+
+**Management**:<br>
+[keys](.keys)
+
 **Query**:<br>
 [haskey](.haskey), [hasval](.hasval), [hastype](.hastype)
 
@@ -20,21 +26,15 @@
 
 [setscramblekey](.setscramblekey)/[getscramblekey](.getscramblekey)
 
-**Utility**:<br>
-[chopget](.chopget) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
-
-**Management**:<br>
-[keys](.keys)
-
-**Data Transfer**:<br>
-[import](.import)/[export](.export) 
-
 **Type Check**:<br>
 [isarray](.isarray) &nbsp; &nbsp; &nbsp; [isbigint](.isbigint) &nbsp; &nbsp; &nbsp; [isboolean](.isboolean) &nbsp; &nbsp; &nbsp; [iscrunch](.iscrunch)
 
 [isdate](.isdate) &nbsp; &nbsp; &nbsp; [isfloat](.isfloat) &nbsp; &nbsp; &nbsp; [isinteger](.isinteger) &nbsp; &nbsp; &nbsp; [isnull](.isnull)
 
 [isnumber](.isnumber) &nbsp; &nbsp; &nbsp; [isobject](.isobject) &nbsp; &nbsp; &nbsp; [isstring](.isstring)
+
+**Utility**:<br>
+[chopget](.chopget) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
 
 &nbsp;
 
