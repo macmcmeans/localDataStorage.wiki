@@ -29,6 +29,9 @@
 **Data Transfer**:<br>
 [import](.import)/[export](.export) 
 
+**Type Check**:<br>
+[isarray](.isarray) &nbsp; &nbsp; &nbsp; [isbigint](.isbigint) &nbsp; &nbsp; &nbsp; [isboolean](.isboolean) &nbsp; &nbsp; &nbsp; [iscrunch](.iscrunch)
+
 &nbsp;
 
 ### Properties:
