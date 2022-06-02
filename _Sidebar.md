@@ -34,7 +34,7 @@
 [isnumber](.isnumber) &nbsp; &nbsp; &nbsp; [isobject](.isobject) &nbsp; &nbsp; &nbsp; [isstring](.isstring)
 
 **Utility**:<br>
-[chopget](.chopget) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
+[chopget](.chopget) &nbsp; &nbsp; &nbsp; [copy](.copy) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
 
 &nbsp;
 
