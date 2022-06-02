@@ -6,6 +6,8 @@ Because JavaScript is running in a single thread in the browser, there are no ra
 
 Both the keyname and its value are case-sensitive. The **localDataStorage** wrapper can be considered a superset of web storage, and it fires its own [change events](LocalStorage-Events).
 
-Data created under this software is considered to be generally incompatible with the HTML5 localStorage API. Keys can still be read (using _getItem_), but since **localDataStorage** handles so much more than just strings, the default string values returned by localStorage won't make much sense. 
+Data created under this software is generally considered incompatible with the HTML5 localStorage API. Keys can still be read (using _getItem_), but since **localDataStorage** handles so much more than just strings, the default string values returned by localStorage won't make much sense. 
+
+Keys are unique, values are not.
 
 When you're ready to include this in your next project, it's [easy to get started](Getting-Started).
