@@ -16,7 +16,9 @@
 [import](.import)/[export](.export) 
 
 **Internal Logic**:<br>
-[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring) &nbsp; &nbsp; &nbsp; [xorstring](.xorstring)
+[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
+
+[xorstring](.xorstring)
 
 **Management**:<br>
 [keys](.keys)
