@@ -15,6 +15,9 @@
 **Data Transfer**:<br>
 [import](.import)/[export](.export) 
 
+**Internal View**:<br>
+[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring) &nbsp; &nbsp; &nbsp; [xorstring](.xorstring)
+
 **Management**:<br>
 [keys](.keys)
 
