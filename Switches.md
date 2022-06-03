@@ -14,19 +14,19 @@ When no switches are used, standard output will be sent to the console, but warn
 
 EXAMPLES:
 
-_Show standard output, ignoring any warnings_<br>
+_Show standard output, ignoring any warnings_
 * z = localDataStorage( 'mac' ); --><br>
-localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).
+localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).<br><br>
 
-_Show standard output, along with any warnings (in this case the prefix has already been used)_<br>
+_Show standard output, along with any warnings (in this case the prefix has already been used)_
 * z = localDataStorage( 'mac', '/w' ); --><br>
 localDataStorage instantiated. The specified prefix (**mac.**) adds 4 bytes to every key name (stored using 8 bytes).<br>
-**Attention!** Keys with this prefix already exist in localStorage for this domain!
+**Attention!** Keys with this prefix already exist in localStorage for this domain!<br><br>
 
-_Show no output whatsoever_<br>
-* z = localDataStorage( 'mac', '/q' ); -->
+_Show no output whatsoever_
+* z = localDataStorage( 'mac', '/q' ); --><br><br>
 
-_Using multiple switches_<br>
+_Using multiple switches_
 * z = localDataStorage( 'my-app-storage', '/q/w/t' ); --><br>
 Tested good: The localStorage API is available
 
