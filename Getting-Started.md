@@ -16,10 +16,10 @@ For example:
 ></script>
 
 <script>
-    > const lds = localDataStorage( 'passphrase.life' );
+    > const lds = localDataStorage( 'prismCipher' );
 
     > lds.version;
-    '2.0.0'
+    '2.0.1'
     
     // create a handy Array Key
     > lds.set( 'authorName', ['Mac'] );
