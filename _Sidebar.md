@@ -15,7 +15,7 @@
 **Data Transfer**:<br>
 [import](.import)/[export](.export) 
 
-**Internal Logic**:<br>
+**Internals**:<br>
 [cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
 
 [xorstring](.xorstring)
