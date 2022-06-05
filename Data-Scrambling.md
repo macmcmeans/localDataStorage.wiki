@@ -2,7 +2,7 @@ Since the data held in localStorage is always viewable, you may opt to obscure k
 
 While not technically encrypted, __scrambled data__ is still quite robust, and is designed to be secure against guessing and arbitrary reconstruction. As such, there is no way to retrieve the original value from a key that's been scrambled in the event the scramble key is lost or forgotten. Likewise, it is impossible to get the original value from a key that's been scrambled and subsequently [renamed](.rename).
 
-Obfuscated data is created via a combination of [xor](.xorstring) and [shuffling](.shufflestring) operations. The difference between plain and obfuscated data is shown below.
+Obfuscated data is created via an internal combination of [xor](.xorstring) and [shuffling](.shufflestring) operations. The difference between plain and obfuscated data is shown below.
 
 EXAMPLES:
 
