@@ -14,13 +14,13 @@ _Setting the key normally_<br>
 
 _Setting the key using the global scramble key (internal default is 123456789n)_<br>
 ● localData.safeset( 'safeKey2', 99.97 )<br>
-👉 Inspecting safeKey2 shows that **99.97** is stored as **ßЭȲĂߩ**.
+👉 Inspecting safeKey2 shows that **99.97** is stored as **vBk\x8E©pt~Îōز**.
 
 <br>
 
 _Setting the key with an explicit user scramble key_<br>
 ● localData.safeset( 'safeKey2', 99.97, 'secret-user-key' )<br>
-👉 Inspecting safeKey2 shows that **99.97** is stored as **ó̡ƿÂґ**.
+👉 Inspecting safeKey2 shows that **99.97** is stored as **૒͑<ұ߈ுܥ»ϡ˄΢आक़࡯\x05**.
 
 <br>
 
