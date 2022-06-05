@@ -12,7 +12,7 @@ _Setting the key normally_<br>
 
 <br>
 
-_Setting the key using the global scramble key (internal default is 123456789)_<br>
+_Setting the key using the global scramble key (internal default is 123456789n)_<br>
 ● localData.safeset( 'safeKey2', 99.97 )<br>
 👉 Inspecting safeKey2 shows that **99.97** is stored as **ßЭȲĂߩ**.
 
