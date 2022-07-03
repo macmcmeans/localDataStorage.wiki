@@ -16,7 +16,7 @@
 [import](.import)/[export](.export) 
 
 **Internals**:<br>
-[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
+[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [crunch](.crunch) &nbsp; &nbsp; &nbsp; [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
 
 [xorstring](.xorstring)
 
