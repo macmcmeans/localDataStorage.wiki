@@ -15,6 +15,9 @@
 **Data Transfer**:<br>
 [import](.import)/[export](.export) 
 
+**Duplicate Values**:<br>
+[countdupes](.countdupes), [showdupes](.showdupes), [listdupes](.listdupes)
+
 **Internals**:<br>
 [cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [crunch](.crunch)/[uncrunch](.uncrunch)
 
