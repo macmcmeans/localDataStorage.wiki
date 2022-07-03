@@ -1,6 +1,6 @@
-Native localStorage will not listen for change events fired from the same tab/page making the change, but fires only when the "storage area has been modified in the [context of another document](https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event)." Depending on your design, this built-in drawback can be debilitating, but localDataStorage easily decimates this typical roadblock.
+Native localStorage will not listen for change events fired from the same tab/page making the change, but fires only when the "storage area has been modified in the [context of another document](https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event)." Depending on your design, this built-in drawback can be debilitating, but localDataStorage easily decimates this typical roadblock by dispatching custom events.
 
-By dispatching custom events, localDataStorage fires on storage key value changes, such as those made by the [set](.set) or [remove](.remove) methods. The event returns an activity timestamp and message, as well as expected details about the affected key(s). The old and new key value [data types](Supported-Data-Types) are also reported.
+The localDataStorage interface fires on storage key value changes, such as those made by the [set](.set) or [remove](.remove) methods. The event returns an activity timestamp and message, as well as expected details about the affected key(s). The old and new key value [data types](Supported-Data-Types) are also reported.
 
 The following code shows everything the event reports:
 
