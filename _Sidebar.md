@@ -2,7 +2,6 @@
 
 [set](.set)/[get](.get) &nbsp; &nbsp; &nbsp; [clear](.clear) &nbsp; &nbsp; &nbsp; [key](.key) &nbsp; &nbsp; &nbsp; [remove](.remove) 
 <br><br>
-
 ### The esoteric ones:
 
 **Array Keys**:<br>
