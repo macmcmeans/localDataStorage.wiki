@@ -13,7 +13,7 @@
 **Data Transfer**:<br>
 [import](.import)/[export](.export) 
 
-**Duplicate Values**:<br>
+**Duplicates**:<br>
 [countdupes](.countdupes), [showdupes](.showdupes), [listdupes](.listdupes)
 
 **Internals**:<br>
