@@ -50,3 +50,8 @@
 
 [length](.length) &nbsp; &nbsp; &nbsp; [quota](.quota) &nbsp; &nbsp; &nbsp; [version](.version)
 
+&nbsp;
+
+### Settings:
+
+[verbosity](.verbosity)
