@@ -48,12 +48,10 @@
 
 **Utility**:<br>
 [chopget](.chopget) &nbsp; &nbsp; &nbsp; [copy](.copy) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
-
 <br><br>
 ### Properties:
 
 [length](.length) &nbsp; &nbsp; &nbsp; [quota](.quota) &nbsp; &nbsp; &nbsp; [version](.version)
-
 <br><br>
 ### Settings:
 
