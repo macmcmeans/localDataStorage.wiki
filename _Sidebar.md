@@ -26,6 +26,11 @@
 **Management**:<br>
 [keys](.keys)
 
+**Memory Consumption**:<br>
+
+**Memory Quota**:<br>
+[showquota](.showquota)
+
 **Query**:<br>
 [haskey](.haskey), [hasval](.hasval), [hastype](.hastype)
 
