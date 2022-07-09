@@ -10,6 +10,6 @@ Data created under this software is generally incompatible with the HTML5 localS
 
 As with localStorage, key names in **localDataStorage** are unique, key values are not. [Duplicate](.showdupes) values are easily discovered.
 
-The process of [storing and retrieving data](LocalStorage-Speed) to and from localStorage isn't very slow, but it cannot compare to memory. When your use-case demands the fastest read times, you can employ [Memory Keys](Memory-Keys) for the best performance.
+The process of [storing and retrieving data](LocalStorage-Speed) to and from localStorage isn't actually slow, but it cannot compare to memory. When your use-case demands the fastest read times, you can employ [Memory Keys](Memory-Keys) for the best performance.
 
 When you're ready to include this in your next project, it's [easy to get started](Getting-Started).
