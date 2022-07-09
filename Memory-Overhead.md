@@ -1,4 +1,4 @@
-The very nature of storing JavaScript primitives in localStorage involves some overhead. Effectively, this means that a one-byte marker flag is used to track the data type for the key value.
+The very nature of storing JavaScript primitives in localStorage involves some extra logic. Effectively, this means that a one-byte marker flag is used to track the data type for the key value.
 
 For example, a key value of 3.14159 reuires 8 bytes of storage (7 for the value plus 1 for the flag). Where everything is treated as a string, one additional byte per key value stored is the price of maintaining the integrity of the data type.
 
