@@ -20,6 +20,6 @@ Unlike primitives, **Objects** can be seen as a collection of properties. This i
 
 _**Thus, a key's value can be any of the following nine "types": Array, BigInt, Boolean, Date, Float, Integer, null, Object or String.**_
 
-Keeping track of a key's data type incurs a small cost in terms of [memory overhead](Memory-Overhead).
+Keeping track of a key's data type incurs a small cost in terms of [storage overhead](Storage-Overhead).
 
 📝 NOTE: The _Symbol_ and _undefined_ types are not supported.
