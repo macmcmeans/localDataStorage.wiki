@@ -1,3 +1,5 @@
+## localStorage Keys
+
 ### The usual suspects:
 
 [set](.set)/[get](.get) &nbsp; &nbsp; &nbsp; [clear](.clear) &nbsp; &nbsp; &nbsp; [key](.key) &nbsp; &nbsp; &nbsp; [remove](.remove) 
@@ -56,3 +58,12 @@
 ### Settings:
 
 [verbosity](.verbosity)
+
+## Memory Keys
+
+### Standard fare:
+
+[_set](._set)/[_get](._get) &nbsp; &nbsp; &nbsp; [_clear](._clear) &nbsp; &nbsp; &nbsp; [_key](._key) &nbsp; &nbsp; &nbsp; [_remove](._remove) 
+<br><br>
+### Uncommon spread:
+
