@@ -2,6 +2,6 @@ As the name suggests, key value pair data is stored in volatile **memory**. Perf
 
 In most cases, using **Memory Keys** is identical to using disk-based localStorage keys.
 
-The following methods can be used to access **Memory Key**s:
+The following methods are available for **Memory Key**s:
 
 [_get](._get)
