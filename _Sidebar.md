@@ -1,4 +1,4 @@
-## localStorage Keys
+# localStorage Keys
 
 ### The usual suspects:
 
@@ -59,7 +59,7 @@
 
 [verbosity](.verbosity)
 
-## Memory Keys
+# Memory Keys
 
 ### Standard fare:
 
