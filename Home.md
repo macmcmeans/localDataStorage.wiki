@@ -4,7 +4,7 @@ As an interface for the HTML5 localStorage API, **localDataStorage**<br>1) lets 
 
 Because JavaScript is running in a single thread in the browser, there are no race conditions or concerns with atomicity using **localDataStorage**. Further, all methods are synchronous. (Obviously, this is not referring to _node.js_, where single-threaded JavaScript is running on a server; or _web workers_, where multiple processes are running in a single thread.)
 
-Both the keyname and its value are case-sensitive. With 80+ total methods and properties, the **localDataStorage** wrapper can be considered a superset of web storage, and it fires its own [change events](LocalStorage-Events).
+Both the keyname and its value are case-sensitive. With 80+ total methods and properties, the **localDataStorage** wrapper can be considered a superset of web storage, and when things change, it conveniently fires its own [change events](LocalStorage-Events).
 
 Data created under this software is generally incompatible with the HTML5 localStorage API. Keys can still be read (using _getItem_), but since **localDataStorage** handles so much more than just strings, the returned values won't make much sense using the native API. 
 
