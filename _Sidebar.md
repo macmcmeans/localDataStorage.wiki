@@ -68,7 +68,7 @@
 ### Uncommon spread:
 
 **Management**:<br>
-[_backup](._backup)/[_restore](._restore)
+[_backup](._backup)/[_restore](._restore) &nbsp; &nbsp; &nbsp; [_keys](._keys)
 
 **Utility**:<br>
 [_chopget](._chopget) &nbsp; &nbsp; &nbsp; [_copy](._copy) &nbsp; &nbsp; &nbsp; [_softset](._softset) &nbsp; &nbsp; &nbsp; [_rename](._rename)
