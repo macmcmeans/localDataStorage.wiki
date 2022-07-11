@@ -1,3 +1,5 @@
+👉🏻 **View this page** [**without sidebar**](https://github.com/macmcmeans/localDataStorage/blob/master/wiki-extra/Memory-Overhead2.md)<br><br>
+
 There is a difference between the memory required to store a key value and the memory consumed in the process. For JavaScript, consumption is doubled that of storage.
 
 The following table illustrates memory storage and consumption, for both a key name and its value, as well as the available methods for determining each:
