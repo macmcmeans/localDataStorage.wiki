@@ -12,6 +12,6 @@ As with localStorage, key names in **localDataStorage** are unique, key values a
 
 The process of [storing and retrieving data](LocalStorage-Speed) to and from localStorage isn't actually slow, but it cannot compare to memory. When your use-case demands the fastest read times, you can employ [Memory Keys](Memory-Keys) for the best performance.
 
-If you'd like to know what goes on under the hood, see the details on [memory management](Memory-Requirements).
+If you'd like to know what goes on under the hood, see the details on [memory usage](Memory-Requirements).
 
 When you're ready to include this in your next project, it's [easy to get started](Getting-Started).
