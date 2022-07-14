@@ -69,8 +69,11 @@
 <br><br>
 ### Uncommon spread:
 
+**Data Sync**:<br>
+[_backup](._backup)/[_restore](._restore)
+
 **Management**:<br>
-[_backup](._backup)/[_restore](._restore) &nbsp; &nbsp; &nbsp; [_keys](._keys)
+[_keys](._keys)
 
 **Type Check**:<br>
 [_isarray](._isarray) &nbsp; &nbsp; &nbsp; [_isbigint](._isbigint) &nbsp; &nbsp; &nbsp; [_isboolean](._isboolean) &nbsp; &nbsp; &nbsp; [_iscrunch](._iscrunch)
