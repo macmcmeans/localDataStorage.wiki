@@ -72,5 +72,14 @@
 **Management**:<br>
 [_backup](._backup)/[_restore](._restore) &nbsp; &nbsp; &nbsp; [_keys](._keys)
 
+**Type Check**:<br>
+[_isarray](._isarray) &nbsp; &nbsp; &nbsp; [_isbigint](._isbigint) &nbsp; &nbsp; &nbsp; [_isboolean](._isboolean) &nbsp; &nbsp; &nbsp; [_iscrunch](._iscrunch)
+
+[_isdate](._isdate) &nbsp; &nbsp; &nbsp; [_isfloat](._isfloat) &nbsp; &nbsp; &nbsp; [_isinteger](._isinteger) &nbsp; &nbsp; &nbsp; [_isnull](._isnull)
+
+[_isnumber](._isnumber) &nbsp; &nbsp; &nbsp; [_isobject](._isobject) &nbsp; &nbsp; &nbsp; [_isstring](._isstring)
+
+[_showtype](._showtype) 
+
 **Utility**:<br>
 [_chopget](._chopget) &nbsp; &nbsp; &nbsp; [_copy](._copy) &nbsp; &nbsp; &nbsp; [_softset](._softset) &nbsp; &nbsp; &nbsp; [_rename](._rename)
