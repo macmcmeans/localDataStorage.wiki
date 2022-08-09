@@ -1,8 +1,8 @@
-Native localStorage will not listen for change events fired from the same tab/page making the change, but fires only when the "storage area has been modified in the [context of another document](https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event)." Depending on your design, this built-in drawback can be debilitating, but **localDataStorage** easily decimates this typical roadblock by dispatching custom events to deliver the pertinent details.
+Native localStorage will not listen for change **events** fired from the same tab/page making the change, but fires only when the "storage area has been modified in the [context of another document](https://developer.mozilla.org/en-US/docs/Web/API/Window/storage_event)." Depending on your design, this built-in drawback can be debilitating, but **localDataStorage** easily decimates this typical roadblock by dispatching custom events to deliver the pertinent details.
 
-The **localDataStorage** interface fires on storage key value changes, such as those made by the [set](.set) or [remove](.remove) methods. The event returns an activity timestamp and message, as well as expected specifics regarding the affected key(s). The old and new key value [data types](Supported-Data-Types) are also reported.
+The **localDataStorage** interface fires on storage key value changes, such as those made by the [set](.set) or [remove](.remove) methods. The **event** returns an activity timestamp and message, as well as expected specifics regarding the affected key(s). The old and new key value [data types](Supported-Data-Types) are also reported.
 
-The following code shows everything the event reports:
+The following code shows everything the **event** reports:
 
 ```js
 // the function to call to catch emitted data
@@ -31,4 +31,4 @@ document.addEventListener(
 );
 ```
 
-The following methods may trigger a change event: [chopget](.chopget), [clear](.clear), [copy](.copy), [forceset](.forceset), [remove](.remove), [rename](.rename), [safeset](.safeset), [set](.set) and [softset](.softset).
+The following methods may trigger a change **event**: [chopget](.chopget), [clear](.clear), [copy](.copy), [forceset](.forceset), [remove](.remove), [rename](.rename), [safeset](.safeset), [set](.set) and [softset](.softset).
