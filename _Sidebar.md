@@ -55,7 +55,7 @@
 <br><br>
 ### Properties:
 
-[length](.length) &nbsp; &nbsp; &nbsp; [quota](.quota) &nbsp; &nbsp; &nbsp; [version](.version)
+[channel](.channel) &nbsp; &nbsp; &nbsp; [length](.length) &nbsp; &nbsp; &nbsp; [quota](.quota) &nbsp; &nbsp; &nbsp; [version](.version)
 <br><br>
 ### Settings:
 
