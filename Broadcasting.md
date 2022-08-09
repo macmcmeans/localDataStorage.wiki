@@ -5,7 +5,7 @@ The default channel name is _localDataStorage_ and can be renamed using the [bro
 To listen on the channel, use code like this
 
 ````js
-const channel = new BroadcastChannel( 'localDataStorage' );
+const myChannel = new BroadcastChannel( 'localDataStorage' );
 channel.addEventListener( 'message', (event) => {
     console.log( event.data );
 });
