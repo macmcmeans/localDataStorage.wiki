@@ -67,7 +67,7 @@
 
 [_set](._set)/[_get](._get) &nbsp; &nbsp; &nbsp; [_clear](._clear) &nbsp; &nbsp; &nbsp; [_key](._key) &nbsp; &nbsp; &nbsp; [_remove](._remove) 
 <br><br>
-### Uncommon spread:
+### Uncommon jam:
 
 **Data Sync**:<br>
 [_backup](._backup)/[_restore](._restore)
