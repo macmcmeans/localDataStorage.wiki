@@ -13,10 +13,10 @@
 [broadcast](.broadcast)
 
 **Bypass**:<br>
-[forceset](.forceset)/[forceget](.forceget)
+[forceset](.forceset) / [forceget](.forceget)
 
 **Data Transfer**:<br>
-[import](.import)/[export](.export) 
+[import](.import) / [export](.export) 
 
 **Duplicates**:<br>
 [countdupes](.countdupes), [showdupes](.showdupes), [listdupes](.listdupes)
