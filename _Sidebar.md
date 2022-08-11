@@ -42,7 +42,7 @@
 **Security**:<br>
 [safeset](.safeset) / [safeget](.safeget) 
 
-[setscramblekey](.setscramblekey)/[getscramblekey](.getscramblekey)
+[setscramblekey](.setscramblekey) / [getscramblekey](.getscramblekey)
 
 **Type Check**:<br>
 [isarray](.isarray)&nbsp; &nbsp; &nbsp; [isbigint](.isbigint)&nbsp; &nbsp; &nbsp; [isboolean](.isboolean)&nbsp; &nbsp; &nbsp; [iscrunch](.iscrunch)
