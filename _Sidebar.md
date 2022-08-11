@@ -24,7 +24,7 @@
 **Internals**:<br>
 [cancrunch](.cancrunch)&nbsp; &nbsp; &nbsp; [crunch](.crunch) / [uncrunch](.uncrunch)
 
-[shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
+[shufflestring](.shufflestring) / [unshufflestring](.unshufflestring)
 
 [xorstring](.xorstring)
 
@@ -68,24 +68,24 @@
 
 ### Standard:
 
-[_set](._set)/[_get](._get) &nbsp; &nbsp; &nbsp; [_clear](._clear) &nbsp; &nbsp; &nbsp; [_key](._key) &nbsp; &nbsp; &nbsp; [_remove](._remove) 
+[_set](._set) / [_get](._get)&nbsp; &nbsp; &nbsp; [_clear](._clear)&nbsp; &nbsp; &nbsp; [_key](._key)&nbsp; &nbsp; &nbsp; [_remove](._remove) 
 <br><br>
 ### Unconventional:
 
 **Data Sync**:<br>
-[_backup](._backup)/[_restore](._restore)
+[_backup](._backup) / [_restore](._restore)
 
 **Management**:<br>
 [_keys](._keys)
 
 **Type Check**:<br>
-[_isarray](._isarray) &nbsp; &nbsp; &nbsp; [_isbigint](._isbigint) &nbsp; &nbsp; &nbsp; [_isboolean](._isboolean) &nbsp; &nbsp; &nbsp; [_iscrunch](._iscrunch)
+[_isarray](._isarray)&nbsp; &nbsp; &nbsp; [_isbigint](._isbigint)&nbsp; &nbsp; &nbsp; [_isboolean](._isboolean)&nbsp; &nbsp; &nbsp; [_iscrunch](._iscrunch)
 
-[_isdate](._isdate) &nbsp; &nbsp; &nbsp; [_isfloat](._isfloat) &nbsp; &nbsp; &nbsp; [_isinteger](._isinteger) &nbsp; &nbsp; &nbsp; [_isnull](._isnull)
+[_isdate](._isdate)&nbsp; &nbsp; &nbsp; [_isfloat](._isfloat)&nbsp; &nbsp; &nbsp; [_isinteger](._isinteger)&nbsp; &nbsp; &nbsp; [_isnull](._isnull)
 
-[_isnumber](._isnumber) &nbsp; &nbsp; &nbsp; [_isobject](._isobject) &nbsp; &nbsp; &nbsp; [_isstring](._isstring)
+[_isnumber](._isnumber)&nbsp; &nbsp; &nbsp; [_isobject](._isobject)&nbsp; &nbsp; &nbsp; [_isstring](._isstring)
 
 [_showtype](._showtype) 
 
 **Utility**:<br>
-[_chopget](._chopget) &nbsp; &nbsp; &nbsp; [_copy](._copy) &nbsp; &nbsp; &nbsp; [_softset](._softset) &nbsp; &nbsp; &nbsp; [_rename](._rename)
+[_chopget](._chopget)&nbsp; &nbsp; &nbsp; [_copy](._copy)&nbsp; &nbsp; &nbsp; [_softset](._softset)&nbsp; &nbsp; &nbsp; [_rename](._rename)
