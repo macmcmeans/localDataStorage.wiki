@@ -22,5 +22,5 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 **Footnotes:**<br>
 ⑴ includes the namespace prefix (6 bytes, in this example)<br>
 ⑵ includes the data type marker flag (always 1 byte)<br>
-⑶ text compression—even on a small scale—makes an impact (if uncompressed this string would consume 24 bytes, not 17)<br>
+⑶ text compression—even on a small scale—makes an impact (uncompressed this string would consume 24 bytes, not 17)<br>
 ⑷ note that the length of the string is inconsequential (13 in this case); for storage the only metric that counts is the byte count
