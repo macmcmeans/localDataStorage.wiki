@@ -2,7 +2,7 @@
 
 ### The usual suspects:
 
-[set](.set) / [get](.get) &nbsp; &nbsp; &nbsp; [clear](.clear) &nbsp; &nbsp; &nbsp; [key](.key) &nbsp; &nbsp; &nbsp; [remove](.remove) 
+[set](.set) / [get](.get)&nbsp; &nbsp; &nbsp; [clear](.clear)&nbsp; &nbsp; &nbsp; [key](.key)&nbsp; &nbsp; &nbsp; [remove](.remove) 
 <br><br>
 ### The esoteric ones:
 
@@ -22,7 +22,7 @@
 [countdupes](.countdupes), [showdupes](.showdupes), [listdupes](.listdupes)
 
 **Internals**:<br>
-[cancrunch](.cancrunch) &nbsp; &nbsp; &nbsp; [crunch](.crunch)/[uncrunch](.uncrunch)
+[cancrunch](.cancrunch)&nbsp; &nbsp; &nbsp; [crunch](.crunch)/[uncrunch](.uncrunch)
 
 [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
 
@@ -40,25 +40,25 @@
 [haskey](.haskey), [hasval](.hasval), [hastype](.hastype)
 
 **Security**:<br>
-[safeset](.safeset)/[safeget](.safeget) 
+[safeset](.safeset) / [safeget](.safeget) 
 
 [setscramblekey](.setscramblekey)/[getscramblekey](.getscramblekey)
 
 **Type Check**:<br>
-[isarray](.isarray) &nbsp; &nbsp; &nbsp; [isbigint](.isbigint) &nbsp; &nbsp; &nbsp; [isboolean](.isboolean) &nbsp; &nbsp; &nbsp; [iscrunch](.iscrunch)
+[isarray](.isarray)&nbsp; &nbsp; &nbsp; [isbigint](.isbigint)&nbsp; &nbsp; &nbsp; [isboolean](.isboolean)&nbsp; &nbsp; &nbsp; [iscrunch](.iscrunch)
 
-[isdate](.isdate) &nbsp; &nbsp; &nbsp; [isfloat](.isfloat) &nbsp; &nbsp; &nbsp; [isinteger](.isinteger) &nbsp; &nbsp; &nbsp; [isnull](.isnull)
+[isdate](.isdate)&nbsp; &nbsp; &nbsp; [isfloat](.isfloat)&nbsp; &nbsp; &nbsp; [isinteger](.isinteger)&nbsp; &nbsp; &nbsp; [isnull](.isnull)
 
-[isnumber](.isnumber) &nbsp; &nbsp; &nbsp; [isobject](.isobject) &nbsp; &nbsp; &nbsp; [isstring](.isstring)
+[isnumber](.isnumber)&nbsp; &nbsp; &nbsp; [isobject](.isobject)&nbsp; &nbsp; &nbsp; [isstring](.isstring)
 
 [showtype](.showtype) 
 
 **Utility**:<br>
-[chopget](.chopget) &nbsp; &nbsp; &nbsp; [copy](.copy) &nbsp; &nbsp; &nbsp; [softset](.softset) &nbsp; &nbsp; &nbsp; [rename](.rename)
+[chopget](.chopget)&nbsp; &nbsp; &nbsp; [copy](.copy)&nbsp; &nbsp; &nbsp; [softset](.softset)&nbsp; &nbsp; &nbsp; [rename](.rename)
 <br><br>
 ### Properties:
 
-[channel](.channel) &nbsp; &nbsp; &nbsp; [length](.length) &nbsp; &nbsp; &nbsp; [quota](.quota) &nbsp; &nbsp; &nbsp; [version](.version)
+[channel](.channel)&nbsp; &nbsp; &nbsp; [length](.length)&nbsp; &nbsp; &nbsp; [quota](.quota)&nbsp; &nbsp; &nbsp; [version](.version)
 <br><br>
 ### Settings:
 
