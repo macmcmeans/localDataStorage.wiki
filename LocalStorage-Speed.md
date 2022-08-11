@@ -6,5 +6,4 @@ How could it be otherwise?
 
 If the raw speed of localStorage by itself is unsatisfactory, you'll get no further joy using **locaDataStorage**. The convenience factor of data type tracking, string compression, etc. comes at a cost, and read/write times will be minimally slower compared to using the native API without a wrapper.
 
-For ultimate speed, **localDataStorage** lets you use [Memory Keys](Memory-Keys). However, change [events](LocalStorage-Events) are not triggered. Your own use-case must determine if this is an "either-or" proposition.
-
+For ultimate speed, **localDataStorage** lets you use [Memory Keys](Memory-Keys). However, change [events](LocalStorage-Events) are not triggered.
