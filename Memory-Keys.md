@@ -1,4 +1,4 @@
-As the name suggests, key data is stored in volatile **memory**. There is no [storage overhead](Storage-Overhead) and performance is orders of magnitude faster. 
+As the name suggests, key data is stored in volatile **memory**. There is no [storage overhead](Storage-Overhead) and performance is orders of magnitude faster, at the slight risk of data loss. 
 
 Keys are set as properties of the object you created when you instantiated localDataStorage. For example, this
 
