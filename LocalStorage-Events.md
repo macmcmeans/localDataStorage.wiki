@@ -19,7 +19,9 @@ const nowICanSeeLocalStorageChangeEvents = function( e ) {
         "old value: "  + e.detail.oldval          + "\n" +
         "new value: "  + e.detail.newval          + "\n" +
         "old type: "   + e.detail.oldtype         + "\n" +
-        "new type: "   + e.detail.newtype
+        "new type: "   + e.detail.newtype         + "\n" +
+        "old base: "   + e.detail.oldbase         + "\n" +
+        "new base: "   + e.detail.newbase
     );
 }
 
