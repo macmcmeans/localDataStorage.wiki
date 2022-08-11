@@ -22,7 +22,7 @@
 [countdupes](.countdupes), [showdupes](.showdupes), [listdupes](.listdupes)
 
 **Internals**:<br>
-[cancrunch](.cancrunch)&nbsp; &nbsp; &nbsp; [crunch](.crunch)/[uncrunch](.uncrunch)
+[cancrunch](.cancrunch)&nbsp; &nbsp; &nbsp; [crunch](.crunch) / [uncrunch](.uncrunch)
 
 [shufflestring](.shufflestring)/[unshufflestring](.unshufflestring)
 
