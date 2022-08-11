@@ -9,6 +9,9 @@
 **Array Keys**:<br>
 [push](.push)/[pull](.pull), [pullall](.pullall) &nbsp; &nbsp; &nbsp; [poke](.poke) &nbsp; &nbsp; &nbsp; [contains](.contains) &nbsp; &nbsp; &nbsp; [where](.where)
 
+**Broadcasting**:<br>
+[broadcast](.broadcast)
+
 **Bypass**:<br>
 [forceset](.forceset)/[forceget](.forceget)
 
