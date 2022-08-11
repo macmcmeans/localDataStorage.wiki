@@ -10,7 +10,7 @@ channel.addEventListener( 'message', (event) => {
     console.log( event.data );
 });
 ````
-where the subscriber will receive a JSON detailing the change event:
+where the subscriber will receive a JSON detailing the change event, for example:
 
 ![image](https://user-images.githubusercontent.com/28242167/183778016-c2be8dc8-6fd6-4f54-beb1-7717565d8ddd.png)
 
