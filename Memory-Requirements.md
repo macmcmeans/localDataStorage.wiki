@@ -16,7 +16,7 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 ☝    | _.set( 'skey1', null )_          | ☝    | ☝       | ☝       | ☝       | null    | null    | null�    | 4 bytes | 5 bytes  | 10 bytes
 ☝    | _.set( 'skey1', {'a':1} )_       | ☝    | ☝       | ☝       | ☝       | Object  | {'a':1} | {'a':1}� | 7 bytes | 8 bytes  | 16 bytes
 ☝    | _.set( 'skey1', 'lds' )_         | ☝    | ☝       | ☝       | ☝       | String  | 'lds'   | lds�     | 3 bytes | 4 bytes  | 8 bytes
-☝    | _.set( 'skey1', 'test string' )_ | ☝    | ☝       | ☝       | ☝       | Compressed<br>String | 'this is some textual string data' | EM>ÃF� | 6 bytes | 7 bytes | 14 bytes⑶
+☝    | _.set( 'skey1', 'test string' )_ | ☝    | ☝       | ☝       | ☝       | Compressed<br>String | 'this is some textual string data' | \x9B8\x17³l\x0Eþeúþt&X>ÃF¥'þa� | 6 bytes | 7 bytes | 14 bytes⑶
 
 <br><br>
 ⑴ includes the namespace prefix (6 bytes, in this example)<br>
