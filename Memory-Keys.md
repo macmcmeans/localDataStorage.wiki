@@ -11,4 +11,4 @@ In most cases, using **Memory Keys** is identical to using disk-based localStora
 
 ✨ To mitigate the risk of data loss, consider using the [backup](_.backup) and [restore](_.restore) methods.
 
-📝 NOTE: **Memory Keys** do not trigger storage change events.
+📝 NOTE: **Memory Keys** do not trigger storage change [events](LocalStorage-Events).
