@@ -8,7 +8,3 @@ const myStorage = localDataStorage( 'hackerNewsVue' );
 would cause all **Memory Keys** to be stored as properties of the _myStorage_ object, and as long as the object is intact so are the keys.
 
 In most cases, using **Memory Keys** is identical to using disk-based localStorage keys.
-
-The following methods are available for **Memory Key**s:
-
-[_get](._get)
