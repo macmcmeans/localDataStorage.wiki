@@ -16,7 +16,7 @@ For example:
 ></script>
 ```
 
-```
+```js
 <script>
     > const lds = localDataStorage( 'prismCipher' );
 
