@@ -19,9 +19,7 @@ For example:
 ```js
 <script>
     > const lds = localDataStorage( 'prismCipher' );
-
-    > lds.version;
-    '3.0.0'
+    💼 localDataStorage instantiated. Your specified prefix (prismCipher.) adds 12 bytes to every key name (stored using 24 bytes).
     
     // create a handy Array Key
     > lds.set( 'authorName', ['Mac'] );
