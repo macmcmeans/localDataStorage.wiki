@@ -9,17 +9,19 @@ The generic call would look something like **localDataStorage( [prefix](https://
 For example:
 
 ```js
-<script 
-    src="https://cdn.jsdelivr.net/gh/macmcmeans/localDataStorage@master/localDataStorage-2.0.1.min.js" 
-    integrity="sha512-DuArtKkhfgR7MTOpX3cqMyxGSAzvSfba/DHiFP2Lo/sN/8ksrXWZ43OFwMlcpd4Q5WQ4/dtwNzZYR5lWLezlPg==" 
+<script
+    src="https://cdn.jsdelivr.net/gh/macmcmeans/localDataStorage@master/localDataStorage-3.0.0.min.js" 
+    integrity="sha512-dEhk3bL90qpWkcHCJDErHbZEY7hGc4ozmKss33HSjwMeSBKBtiw/XVIE7tb5u+iOEp6dTIR9sCWW7J3txeTQIw==" 
     crossorigin="anonymous"
 ></script>
+```
 
+```
 <script>
     > const lds = localDataStorage( 'prismCipher' );
 
     > lds.version;
-    '2.0.1'
+    '3.0.0'
     
     // create a handy Array Key
     > lds.set( 'authorName', ['Mac'] );
