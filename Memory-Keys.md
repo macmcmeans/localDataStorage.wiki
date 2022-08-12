@@ -9,6 +9,6 @@ would cause all **Memory Keys** to be stored as properties of the _myStorage_ ob
 
 In most cases, using **Memory Keys** is identical to using disk-based localStorage keys. For example, [get](.get) and [_get](._get) (Memory Key method) are practically the same.
 
-✨ To mitigate the risk of data loss, consider using the [backup](_.backup) and [restore](_.restore) methods.
+✨ To mitigate the risk of data loss, consider using the [backup](._backup) and [restore](._restore) methods.
 
 📝 NOTE: **Memory Keys** do not trigger storage change [events](LocalStorage-Events).
