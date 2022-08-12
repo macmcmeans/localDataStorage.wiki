@@ -1,4 +1,4 @@
-Unlike the HTML5 localStorage API that stores only strings, [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) lets you seamlessly work with six of the eight existing JavasScript data types. This includes five of the primitive values (_BigInt_, _Boolean_, _null_, _Number_ and _String_), as well as _Objects_.
+Unlike the HTML5 localStorage API that only handles strings, [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) lets you seamlessly work with six of the eight existing JavasScript data types. This includes five of the primitive values (_BigInt_, _Boolean_, _null_, _Number_ and _String_), as well as _Objects_.
 
 **Boolean type**<br>
 A **Boolean** represents a logical entity and can have two values: true or false.
