@@ -11,8 +11,8 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 ☝    | _.set( 'skey1', true )_          | ☝    | ☝       | ☝       | ☝       | Boolean | true    | 1�       | 1 byte  | 2 bytes  | 4 bytes
 ☝    | _.set( 'skey1', false )_         | ☝    | ☝       | ☝       | ☝       | Boolean | false   | 0�       | 1 byte  | 2 bytes  | 4 bytes
 ☝    | _.set( 'skey1', Date() )_        | ☝    | ☝       | ☝       | ☝       | Date    |  ~      | ZVRnbZS�&nbsp;⑸ | 7 bytes | 8 bytes  | 16 bytes
-☝    | _.set( 'skey1', 19.99 )_         | ☝    | ☝       | ☝       | ☝       | Float   | 2149.99   | 1w.14�   | 5 bytes | 6 bytes  | 12 bytes
-☝    | _.set( 'skey1', 1234 )_          | ☝    | ☝       | ☝       | ☝       | Integer | 9182736450     | 1g]vJ(�    | 6 bytes | 7 bytes  | 14 bytes
+☝    | _.set( 'skey1', 19.99 )_         | ☝    | ☝       | ☝       | ☝       | Float   | 2149.99   | 1w.14�&nbsp;⑹   | 5 bytes | 6 bytes  | 12 bytes
+☝    | _.set( 'skey1', 1234 )_          | ☝    | ☝       | ☝       | ☝       | Integer | 9182736450     | 1g]vJ(�&nbsp;⑹    | 6 bytes | 7 bytes  | 14 bytes
 ☝    | _.set( 'skey1', null )_          | ☝    | ☝       | ☝       | ☝       | null    | null    | null�    | 4 bytes | 5 bytes  | 10 bytes
 ☝    | _.set( 'skey1', {'a':1} )_       | ☝    | ☝       | ☝       | ☝       | Object  | {'a':1} | {'a':1}� | 7 bytes | 8 bytes  | 16 bytes
 ☝    | _.set( 'skey1', 'lds' )_         | ☝    | ☝       | ☝       | ☝       | String  | 'lds'   | lds�     | 3 bytes | 4 bytes  | 8 bytes
@@ -24,4 +24,5 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 ⑵ includes the data type marker flag (always 1 byte)<br>
 ⑶ text compression—even on a small scale—makes an impact (uncompressed this string consumes 24 bytes, not 17)<br>
 ⑷ note that string length is inconsequential (13 in this case); for storage the only metric that counts is byte count<br>
-⑸ dates are automatically stored compressed
+⑸ dates are automatically stored compressed, providing a degree of obfuscation as well
+⑹ numbers (floats and integers) are automatically stored compressed, providing a degree of obfuscation as well
