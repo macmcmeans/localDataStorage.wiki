@@ -24,5 +24,5 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 ⑵ includes the data type marker flag (always 1 byte)<br>
 ⑶ text compression—even on a small scale—makes an impact (uncompressed this string consumes 24 bytes, not 17)<br>
 ⑷ note that string length is inconsequential (13 in this case); for storage the only metric that counts is byte count<br>
-⑸ dates are automatically stored compressed, providing a degree of obfuscation as well
+⑸ dates are automatically stored compressed, providing a degree of obfuscation as well<br>
 ⑹ numbers (floats and integers) are automatically stored compressed, providing a degree of obfuscation as well
