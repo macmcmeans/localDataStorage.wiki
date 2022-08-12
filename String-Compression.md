@@ -2,4 +2,6 @@ The [localDataStorage](https://github.com/macmcmeans/localDataStorage/wiki) util
 
 The compression logic is suitable for crunching very short strings, but does not work well for general purpose data. It can compress text by 40-50% on average, with English phrases providing superior results, and even strings of two or three bytes can be optimized for space.
 
-The original SMAZ appears to calculate compression ratios based on _string length_. For example, the following graphemes will each maintain a length of 1 after compression, but each will also conflate from 1 byte to 2 bytes: **z**, **x**, **<** and **>**. In contrast, the version included here is modified to prioritize _byte count_ regardless of length, which is much more appropriate for efficient storage.  
+The original SMAZ appears to calculate compression ratios based on _string length_. For example, the following graphemes will each maintain a length of 1 after compression, but each will also conflate from 1 byte to 2 bytes: **z**, **x**, **<** and **>**. In contrast, the version included here is modified to prioritize _byte count_ regardless of length, which is much more appropriate for efficient storage.
+
+📝 NOTE: Dates, floats and integers are always stored compressed. This not only saves storage, but offers a measure of obfuscation, as well.
