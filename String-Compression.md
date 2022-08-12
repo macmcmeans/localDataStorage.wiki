@@ -4,4 +4,4 @@ The compression logic is suitable for crunching very short strings, but does not
 
 The original SMAZ appears to calculate compression ratios based on _string length_. For example, the following graphemes will each maintain a length of 1 after compression, but each will also conflate from 1 byte to 2 bytes: **z**, **x**, **<** and **>**. In contrast, the version included here is modified to prioritize _byte count_ regardless of length, which is much more appropriate for efficient storage.
 
-📝 NOTE: Dates, floats and integers are always stored compressed. This not only saves storage, but offers a measure of obfuscation, as well.
+📝 NOTE: Dates, floats and integers are always stored compressed. This not only saves storage but also offers a measure of data protection through obfuscation.
