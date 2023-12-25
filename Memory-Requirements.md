@@ -11,7 +11,7 @@ lds-1.| _.set( 'skey1', '["x"]' )_       | skey1 | 5 bytes | 11 bytes | 22 bytes
 ☝    | _.set( 'skey1', true )_          | ☝    | ☝       | ☝       | ☝       | Boolean | true    | 1�       | 1 byte  | 2 bytes  | 4 bytes
 ☝    | _.set( 'skey1', false )_         | ☝    | ☝       | ☝       | ☝       | Boolean | false   | 0�       | 1 byte  | 2 bytes  | 4 bytes
 ☝    | _.set( 'skey1', Date() )_        | ☝    | ☝       | ☝       | ☝       | Date    |  ~      | ZVRnbZS�&nbsp;⑸ | 7 bytes | 8 bytes  | 16 bytes
-☝    | _.set( 'skey1', 21.49 )_         | ☝    | ☝       | ☝       | ☝       | Float   | 2149.99   | 1w.14�&nbsp;⑹   | 5 bytes | 6 bytes  | 12 bytes
+☝    | _.set( 'skey1', 2149.99 )_         | ☝    | ☝       | ☝       | ☝       | Float   | 2149.99   | 1w.14�&nbsp;⑹   | 5 bytes | 6 bytes  | 12 bytes
 ☝    | _.set( 'skey1', 9182736450 )_          | ☝    | ☝       | ☝       | ☝       | Integer | 9182736450     | 1g]vJ(�&nbsp;⑹    | 6 bytes | 7 bytes  | 14 bytes
 ☝    | _.set( 'skey1', null )_          | ☝    | ☝       | ☝       | ☝       | null    | null    | null�    | 4 bytes | 5 bytes  | 10 bytes
 ☝    | _.set( 'skey1', {'a':1} )_       | ☝    | ☝       | ☝       | ☝       | Object  | {'a':1} | {'a':1}� | 7 bytes | 8 bytes  | 16 bytes
