@@ -78,6 +78,9 @@
 **Management**:<br>
 [_keys](._keys)
 
+**Security**:<br>
+[_safeset](._safeset) / [_safeget](._safeget) 
+
 **Type Check**:<br>
 [_isarray](._isarray)&nbsp; &nbsp; &nbsp; [_isbigint](._isbigint)&nbsp; &nbsp; &nbsp; [_isboolean](._isboolean)&nbsp; &nbsp; &nbsp; [_iscrunch](._iscrunch)
 
