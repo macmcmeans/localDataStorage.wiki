@@ -6,7 +6,7 @@ To listen on the channel, use code like this
 
 ````js
 const myChannel = new BroadcastChannel( 'localDataStorage' );
-channel.addEventListener( 'message', (event) => {
+myChannel.addEventListener( 'message', (event) => {
     console.log( event.data );
 });
 ````
